@@ -1,7 +1,9 @@
-// prisma/seed.ts
+// prisma/seed.mjs
 // Creates the admin user from ADMIN_EMAIL / ADMIN_PASSWORD (idempotent).
+// Plain JS so it runs inside the production container (the CI/CD pipeline
+// calls `prisma db seed` after `prisma migrate deploy`).
+// Locally: node --env-file=.env prisma/seed.mjs
 // Site content needs no seeding — anything not yet saved falls back to src/content/*.ts.
-import 'dotenv/config';
 import bcrypt from 'bcryptjs';
 import { PrismaClient } from '@prisma/client';
 

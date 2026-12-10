@@ -2,6 +2,10 @@
 const nextConfig = {
   reactStrictMode: true,
   output: 'standalone',
+  // Needed at runtime by prisma/seed.mjs inside the container
+  outputFileTracingIncludes: {
+    '/**/*': ['./node_modules/bcryptjs/**'],
+  },
   trailingSlash: false,
   images: {
     unoptimized: true,

@@ -124,7 +124,7 @@ function Shell({ user, siteUrl }: { user: AdminUser; siteUrl: string }) {
       if (dirty) {
         const leave = await confirm({
           title: 'Leave without saving?',
-          message: 'You have changes in this section that haven’t been published yet.',
+          message: 'You’ve made changes here that you haven’t saved yet.',
           confirmLabel: 'Discard changes',
           cancelLabel: 'Keep editing',
           tone: 'danger',

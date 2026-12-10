@@ -16,7 +16,7 @@ export default function EscapeRoomClient() {
         <div className={styles.titleBlock}>
           <h1 className={styles.title}>Teaching Escape Room App</h1>
           <p className={styles.lead}>
-            An interactive, case-based learning experience for dermatology aspirants — fun,
+            An interactive, case-based learning experience for dermatology aspirants. Fun,
             high-retention, and structured.
           </p>
         </div>
@@ -98,7 +98,7 @@ export default function EscapeRoomClient() {
             </li>
             <li>
               <span className={styles.howNum}>3</span>
-              <span>Pick up items — select them from your inventory to use on objects</span>
+              <span>Pick up items, then select them from your inventory to use on objects</span>
             </li>
             <li>
               <span className={styles.howNum}>4</span>
@@ -123,7 +123,7 @@ export default function EscapeRoomClient() {
           <div className={styles.statusRow}>
             <div className={styles.statusDot} />
             <span className={styles.statusText}>
-              Room 1 playable — Room 2 and study mode in progress
+              Room 1 is playable. Room 2 and study mode are in progress
             </span>
           </div>
 

@@ -88,7 +88,7 @@ export default function AccountSection() {
     <>
       <SectionHeader eyebrow="Settings" title="Your account" lead={`Signed in as ${user.email}`} />
 
-      <Card title="Display name" hint="Used in your studio greeting.">
+      <Card title="Display name" hint="This is the name the studio greets you with.">
         <Grid>
           <TextField label="Name" value={name} onChange={setName} />
           <div style={{ alignSelf: 'end' }}>
@@ -106,7 +106,7 @@ export default function AccountSection() {
 
       <Card
         title="Password"
-        hint="At least 10 characters. A short phrase is easier to remember than a jumble."
+        hint="Use at least 10 characters. A short phrase is easier to remember than random letters."
       >
         <Grid>
           <PasswordInput

@@ -1,7 +1,7 @@
 // src/content/about.ts
 export type AboutContent = {
   title: string;
-  /** Paragraphs — separated by a blank line in the admin editor */
+  /** Paragraphs: separated by a blank line in the admin editor */
   body: string[];
   highlights: string[];
   image: string;

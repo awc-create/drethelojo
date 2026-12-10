@@ -90,7 +90,7 @@ export default function ResearchClient({ initialPublications }: Props) {
         <p className={styles.kicker}>Research</p>
         <h1 className={styles.title}>Publications & academic work.</h1>
         <p className={styles.lead}>
-          A curated view of research outputs — collaborations, original work, and ongoing projects.
+          A curated view of research outputs: collaborations, original work, and ongoing projects.
         </p>
 
         <div className={styles.metaRow}>

@@ -15,7 +15,7 @@ export type Rotation = {
 
 export const CLINICAL_ROTATIONS: Rotation[] = [
   {
-    title: 'IMT — ICU',
+    title: 'IMT: ICU',
     location: 'ICU',
     start: '2025-11-01',
     end: '2026-03-01',
@@ -30,7 +30,7 @@ export const CLINICAL_ROTATIONS: Rotation[] = [
     goals: ['Sharpen structured handovers', 'Build dermatology-aligned acute medicine confidence'],
   },
   {
-    title: 'IMT — Oncology',
+    title: 'IMT: Oncology',
     location: 'Oncology',
     start: '2026-03-01',
     end: '2026-07-01',

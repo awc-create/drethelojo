@@ -45,18 +45,18 @@ export default function HeroSection() {
       block="hero"
       eyebrow="Home page"
       title="Hero"
-      lead="The first thing visitors see — your name, headline, portrait and the two main buttons."
+      lead="The top of your home page: your name, headline, photo and the two buttons."
       viewPath="/"
     >
       {(hero, _set, patch) => (
         <>
           <HeroPreview hero={hero} />
 
-          <Card title="Words" hint="Keep the headline to one or two lines for the cleanest look.">
+          <Card title="Words" hint="Short is better. One or two lines for the headline looks best.">
             <Grid>
               <TextField
                 full
-                label="Small line above your name"
+                label="Line above your name"
                 value={hero.kicker}
                 maxLength={90}
                 onChange={(kicker) => patch({ kicker })}
@@ -73,7 +73,7 @@ export default function HeroSection() {
               <TextArea
                 full
                 rows={3}
-                label="Supporting sentence"
+                label="Sentence under the headline"
                 value={hero.sub}
                 maxLength={240}
                 onChange={(sub) => patch({ sub })}
@@ -83,7 +83,7 @@ export default function HeroSection() {
 
           <Card
             title="Buttons"
-            hint="Links can be a page on the site (e.g. /research) or a full web address."
+            hint="A link can be a page on your site, like /research, or a full web address."
           >
             <Grid>
               <TextField
@@ -110,14 +110,14 @@ export default function HeroSection() {
               />
               <TagsField
                 full
-                label="Highlight chips"
+                label="Little tags under the buttons"
                 value={hero.chips}
                 onChange={(chips) => patch({ chips })}
               />
             </Grid>
           </Card>
 
-          <Card title="Portrait" hint="A tall (portrait) photo works best. JPG or WEBP, under 8MB.">
+          <Card title="Portrait" hint="A tall photo works best. JPG or WEBP, under 8MB.">
             <Grid>
               <MediaField
                 full
@@ -129,7 +129,7 @@ export default function HeroSection() {
               <TextField
                 full
                 label="Photo description"
-                hint="Read aloud by screen readers."
+                hint="A few words describing the photo, for people using screen readers."
                 value={hero.imageAlt}
                 onChange={(imageAlt) => patch({ imageAlt })}
               />

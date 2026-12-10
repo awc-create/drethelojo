@@ -48,7 +48,7 @@ export function MilestonesSection() {
       block="milestones"
       eyebrow="Journey"
       title="Milestones"
-      lead="The at-a-glance strip at the top of the Journey page — where you are now and what's next."
+      lead="The short summary at the top of the Journey page: where you are now and what's coming next."
       viewPath="/journey"
     >
       {(items, set) => (
@@ -84,7 +84,7 @@ export function MilestonesSection() {
               <div className={ui.full}>
                 <Toggle
                   label="Highlight in olive"
-                  description="Use for the one or two milestones you most want noticed."
+                  description="Use this on the one or two you most want people to notice."
                   checked={m.tone === 'olive'}
                   onChange={(on) => update({ tone: on ? 'olive' : 'neutral' })}
                 />
@@ -104,7 +104,7 @@ export function RotationsSection() {
       block="rotations"
       eyebrow="Journey"
       title="Clinical rotations"
-      lead="Your timeline. The current rotation is worked out automatically from the dates."
+      lead="Your rotations, in order. The site works out which one you're on now from the dates."
       viewPath="/journey"
     >
       {(items, set) => (
@@ -137,7 +137,7 @@ export function RotationsSection() {
             <Grid>
               <TextField
                 label="Title"
-                placeholder="IMT — ICU"
+                placeholder="IMT: ICU"
                 value={r.title}
                 onChange={(title) => update({ title })}
               />
@@ -155,7 +155,7 @@ export function RotationsSection() {
               <TextField
                 type="date"
                 label="End"
-                hint="The day after the last day works best."
+                hint="Use the day after your last day."
                 value={r.end}
                 onChange={(end) => update({ end })}
               />
@@ -203,7 +203,7 @@ export function TrainingSection() {
       block="training"
       eyebrow="Portfolio"
       title="Training pathway"
-      lead="The step-by-step route into dermatology shown on the Training page."
+      lead="The route into dermatology, step by step, as shown on the Training page."
       viewPath="/training"
     >
       {(items, set) => (
@@ -233,7 +233,7 @@ export function TrainingSection() {
               />
               <SelectField<TrainingStatus>
                 label="Status"
-                allowEmpty="— Not set —"
+                allowEmpty="Not set"
                 options={TRAINING_STATUSES}
                 value={t.status}
                 onChange={(status) => update({ status })}
@@ -303,7 +303,7 @@ export function PublicationsSection() {
       block="publications"
       eyebrow="Portfolio"
       title="Research & publications"
-      lead="Papers, posters, abstracts and talks. Featured items are shown first on the home page."
+      lead="Your papers, posters, abstracts and talks. Anything marked as featured shows up on the home page."
       viewPath="/research"
     >
       {(items, set) => (
@@ -370,7 +370,7 @@ export function PublicationsSection() {
               />
               <SelectField<PublicationStatus>
                 label="Status"
-                allowEmpty="— Not set —"
+                allowEmpty="Not set"
                 options={PUB_STATUSES}
                 value={p.status}
                 onChange={(status) => update({ status })}
@@ -407,7 +407,7 @@ export function PublicationsSection() {
                     full
                     rows={3}
                     label="Citation (optional)"
-                    hint="Leave blank to generate it automatically."
+                    hint="Leave this empty and the site will write it for you."
                     value={p.citation}
                     onChange={(citation) => update({ citation })}
                   />
@@ -451,7 +451,7 @@ export function ProjectsSection() {
       block="projects"
       eyebrow="Portfolio"
       title="Projects"
-      lead="AI, education and clinical projects. The first two featured projects appear on the home page."
+      lead="Your AI, teaching and clinical projects. The first two you mark as featured show on the home page."
       viewPath="/projects"
     >
       {(items, set) => (
@@ -518,7 +518,7 @@ export function ProjectsSection() {
                 full
                 rows={3}
                 label="Summary"
-                hint="One or two sentences for the project card."
+                hint="One or two sentences. This is what shows on the project card."
                 value={p.summary}
                 onChange={(summary) => update({ summary })}
               />

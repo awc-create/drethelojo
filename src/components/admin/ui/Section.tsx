@@ -52,9 +52,7 @@ export function SectionHeader({
         {lead ? <p className={s.lead}>{lead}</p> : null}
         {updatedAt !== undefined ? (
           <p className={s.meta} style={{ marginTop: 10 }}>
-            {isDefault || !updatedAt
-              ? 'Showing the original site content'
-              : `Last saved ${timeAgo(updatedAt)}`}
+            {isDefault || !updatedAt ? 'Not changed yet' : `Last saved ${timeAgo(updatedAt)}`}
           </p>
         ) : null}
       </div>
@@ -68,7 +66,7 @@ export function SectionHeader({
               const ok = await confirm({
                 title: 'Restore original content?',
                 message:
-                  'This replaces everything in this section with the content the site launched with. Your saved edits here will be lost.',
+                  'This puts this section back to how it was when the site launched. Any changes you saved here will be lost.',
                 confirmLabel: 'Restore',
                 tone: 'danger',
               });

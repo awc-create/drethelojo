@@ -1,8 +1,8 @@
 // src/lib/deviceLock.ts
 // Private-preview lock. Edge-safe (used by middleware).
 //
-//  • SITE_DEVICE_KEY — your own devices. Unlock lasts a year.
-//  • SITE_GUEST_KEY  — for sharing. Unlock expires after SITE_GUEST_HOURS (default 3).
+//  • SITE_DEVICE_KEY: your own devices. Unlock lasts a year.
+//  • SITE_GUEST_KEY : for sharing. Unlock expires after SITE_GUEST_HOURS (default 3).
 //
 // Open /api/device/unlock?key=<key> to unlock a browser. Cookies hold a signed
 // token, never the key; guest tokens carry a signed expiry, so copying the

@@ -57,7 +57,7 @@ export const PROJECTS: Project[] = [
     status: 'Active',
     year: 2026,
     summary:
-      'An interactive, case-based learning experience for dermatology aspirants — fun, high-retention, and structured.',
+      'An interactive, case-based learning experience for dermatology aspirants. Fun, structured and easy to remember.',
     tags: ['Education', 'Dermatology', 'Game'],
     stack: ['Next.js', 'TypeScript'],
     featured: true,
@@ -75,7 +75,7 @@ export const PROJECTS: Project[] = [
     summary:
       'Quality improvement and teaching outputs developed alongside training, with a focus on measurable clinical outcomes.',
     tags: ['Clinical', 'Education'],
-    stack: ['—'],
+    stack: [],
     featured: false,
     links: {
       slides: '', // add later

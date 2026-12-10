@@ -19,7 +19,7 @@ export function AboutSection() {
       block="about"
       eyebrow="Pages"
       title="About"
-      lead="Your story in your own words. Each paragraph shows as its own block on the About page."
+      lead="Tell people a bit about yourself. Each paragraph shows separately on the About page."
       viewPath="/about"
     >
       {(about, _set, patch) => (
@@ -43,7 +43,7 @@ export function AboutSection() {
               <ListField
                 full
                 label="Highlights"
-                hint="Short points shown as a list — e.g. interests, values, focus areas."
+                hint="A few short points, like what you focus on or care about."
                 addLabel="Add highlight"
                 value={about.highlights}
                 onChange={(highlights) => patch({ highlights })}
@@ -52,7 +52,7 @@ export function AboutSection() {
           </Card>
           <Card
             title="Photo"
-            hint="Optional. Without one, the page shows its illustration instead."
+            hint="Optional. If you leave this empty, the page shows an illustration instead."
           >
             <Grid>
               <MediaField
@@ -83,7 +83,7 @@ export function ContactSection() {
       block="contact"
       eyebrow="Pages"
       title="Contact"
-      lead="How people reach you. Shown on the home page and on the Contact page."
+      lead="How people can get in touch. This shows on the home page and the Contact page."
       viewPath="/contact"
     >
       {(contact, _set, patch) => (
@@ -117,7 +117,7 @@ export function ContactSection() {
               />
               <TextField
                 full
-                label="Small closing line"
+                label="Small line at the bottom"
                 value={contact.note}
                 placeholder="Dermatology · Research · AI · Education"
                 onChange={(note) => patch({ note })}
@@ -126,7 +126,7 @@ export function ContactSection() {
           </Card>
           <Card
             title="Profile links"
-            hint="LinkedIn, Google Scholar, ORCID and anything else worth linking."
+            hint="LinkedIn, Google Scholar, ORCID, or anywhere else people can find your work."
           >
             <LinksField<ContactLink>
               label="Links"
@@ -150,7 +150,7 @@ export function FooterSection() {
       block="footer"
       eyebrow="Pages"
       title="Footer & socials"
-      lead="The icons and name at the bottom of every page."
+      lead="The social icons and your name at the bottom of every page."
       viewPath="/"
     >
       {(footer, _set, patch) => (
@@ -165,7 +165,7 @@ export function FooterSection() {
             <div className={ui.full}>
               <LinksField<SocialLink>
                 label="Social icons"
-                hint="Only the ones you add here are shown."
+                hint="Only the ones you add here will show up."
                 firstKey="platform"
                 firstLabel="Platform"
                 firstOptions={SOCIAL_PLATFORMS}
@@ -189,7 +189,7 @@ export function FaqSection() {
       block="faq"
       eyebrow="Pages"
       title="FAQs"
-      lead="Questions people often ask you — about your work, collaboration, speaking or mentoring."
+      lead="Questions people often ask you, like how to collaborate, book you to speak, or get mentoring."
       viewPath="/faq"
     >
       {(faqs, set) => (
@@ -231,7 +231,7 @@ export function CvSection() {
       block="cv"
       eyebrow="Portfolio"
       title="CV"
-      lead="Upload your latest CV as a PDF. The CV button in the menu opens it."
+      lead="Upload your latest CV as a PDF. The CV button in the site menu will open it."
       viewPath="/cv"
     >
       {(cv, _set, patch) => (

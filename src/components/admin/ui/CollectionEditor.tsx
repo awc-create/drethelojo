@@ -93,7 +93,7 @@ export function CollectionEditor<T>({
     if (index === null || !current) return;
     const ok = await confirm({
       title: `Delete this ${noun}?`,
-      message: `“${getTitle(current) || `Untitled ${noun}`}” will be removed when you save.`,
+      message: `“${getTitle(current) || `Untitled ${noun}`}” will be removed once you save.`,
       confirmLabel: 'Delete',
       tone: 'danger',
     });
@@ -160,7 +160,7 @@ export function CollectionEditor<T>({
             );
           })}
           {!items.length ? (
-            <li className={s.noMatch}>No {noun}s yet — add your first one.</li>
+            <li className={s.noMatch}>No {noun}s yet. Add your first one.</li>
           ) : !visible.length ? (
             <li className={s.noMatch}>Nothing matches “{query}”.</li>
           ) : null}
@@ -232,7 +232,7 @@ export function CollectionEditor<T>({
           <div className={ui.card}>
             <div className={ui.empty}>
               <strong>Nothing selected</strong>
-              Pick a {noun} on the left, or create a new one.
+              Choose one from the list, or add a new one.
             </div>
           </div>
         )}

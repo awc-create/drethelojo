@@ -77,7 +77,7 @@ export const PUBLICATIONS: Publication[] = [
   },
   {
     id: 'p2',
-    title: 'AI in dermatology — project/paper title placeholder',
+    title: 'AI in dermatology (placeholder title)',
     year: 2026,
     type: 'Abstract',
     role: 'First author',

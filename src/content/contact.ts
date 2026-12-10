@@ -19,7 +19,7 @@ export type ContactConfig = {
 
 export const CONTACT: ContactConfig = {
   title: 'Let’s connect.',
-  lead: 'For research collaboration, speaking, or project enquiries — feel free to reach out. Messages are typically replied to within a few days.',
+  lead: 'For research collaboration, speaking, or project enquiries, feel free to reach out. Messages are typically replied to within a few days.',
 
   email: 'ethel@example.com',
   location: 'United Kingdom',

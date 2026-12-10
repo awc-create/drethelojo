@@ -9,7 +9,7 @@ export default function TrainingHero() {
       <p className={styles.kicker}>Training</p>
       <h1 className={styles.title}>Dermatology training pathway (UK).</h1>
       <p className={styles.lead}>
-        A clear breakdown of the prerequisites and training stages — from A-levels to consultant.
+        A clear breakdown of the prerequisites and training stages, from A-levels to consultant.
       </p>
 
       <div className={styles.actions}>

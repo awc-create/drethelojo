@@ -50,7 +50,7 @@ export default function Research() {
           <p className={styles.kicker}>Research</p>
           <h2 className={styles.title}>Selected work & collaborations.</h2>
           <p className={styles.lead}>
-            A snapshot of publications, abstracts, and projects — shaped by curiosity, rigour, and
+            A snapshot of publications, abstracts, and projects, shaped by curiosity, rigour, and
             practical impact in dermatology.
           </p>
         </header>

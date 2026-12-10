@@ -53,7 +53,7 @@ export function MediaField({
       const uploaded = await uploadFile(file, folder);
       onChange(uploaded.url);
       onUploaded?.({ url: uploaded.url, name: file.name });
-      toast.success('Uploaded', { description: 'Remember to save to publish it.' });
+      toast.success('Uploaded', { description: 'Press Save & publish to put it on the site.' });
     } catch (err) {
       toast.error('Upload failed', { description: err instanceof Error ? err.message : undefined });
     } finally {
@@ -211,12 +211,12 @@ export function MediaPicker({
           ) : !ready ? (
             <div className={s.empty}>
               <strong>Uploads aren&apos;t switched on yet</strong>
-              You can paste an image link into the field instead.
+              You can paste an image link into the field for now.
             </div>
           ) : files.length === 0 ? (
             <div className={s.empty}>
               <strong>Nothing here yet</strong>
-              Upload a file and it will appear in your library.
+              Anything you upload will show up here.
             </div>
           ) : (
             <div className={s.mediaGrid}>

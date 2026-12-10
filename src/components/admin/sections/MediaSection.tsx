@@ -75,7 +75,7 @@ export default function MediaSection() {
   const remove = async (f: MediaFile) => {
     const yes = await confirm({
       title: 'Delete this file?',
-      message: `“${f.name}” will be removed permanently. Anywhere it's still used on the site will show a gap.`,
+      message: `“${f.name}” will be gone for good. If it's still used anywhere on the site, that spot will be empty.`,
       confirmLabel: 'Delete file',
       tone: 'danger',
     });
@@ -96,7 +96,7 @@ export default function MediaSection() {
       <SectionHeader
         eyebrow="Library"
         title="Media"
-        lead="Every photo and PDF you've uploaded. Pick them from any image field, or copy a link."
+        lead="All the photos and PDFs you've uploaded. You can pick these from any image field, or copy a link."
       >
         <button
           type="button"
@@ -119,8 +119,7 @@ export default function MediaSection() {
 
       {!ready ? (
         <div className={ui.notice}>
-          Uploads aren&apos;t connected yet. Once storage is switched on, your files will appear
-          here.
+          Uploads aren&apos;t switched on yet. Once they are, your files will show up here.
         </div>
       ) : (
         <div
@@ -142,8 +141,8 @@ export default function MediaSection() {
         >
           <FiUploadCloud />
           <span>
-            <strong>Drop photos or PDFs here</strong> or click to choose · JPG, PNG, WEBP up to 8MB
-            · PDF up to 20MB
+            <strong>Drag photos or PDFs here</strong>, or click to choose. Photos up to 8MB, PDFs up
+            to 20MB.
           </span>
         </div>
       )}
@@ -174,7 +173,7 @@ export default function MediaSection() {
         <div className={ui.card}>
           <div className={ui.empty}>
             <strong>No files yet</strong>
-            Uploads you make anywhere in the studio will collect here.
+            Anything you upload, from any section, will show up here.
           </div>
         </div>
       ) : (

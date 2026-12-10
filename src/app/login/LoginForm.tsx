@@ -61,7 +61,7 @@ export default function LoginForm() {
             EO
           </span>
           <h1 className={styles.title}>Welcome back</h1>
-          <p className={styles.sub}>Sign in to your studio to update drethelojo.com.</p>
+          <p className={styles.sub}>Sign in to make changes to drethelojo.com.</p>
 
           {error ? (
             <p className={styles.error} role="alert">

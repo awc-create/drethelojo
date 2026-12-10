@@ -28,7 +28,7 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
     tag: 'Research',
     title: 'Research & Publications',
     detail:
-      'Contributing to collaborative papers and leading original work — focused on dermatology outcomes and evidence-based care.',
+      'Contributing to collaborative papers and leading original work, focused on dermatology outcomes and evidence-based care.',
   },
   {
     year: 'Project',
@@ -42,7 +42,7 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
     tag: 'Education',
     title: 'Teaching Escape Room App',
     detail:
-      'Designing an interactive learning experience for dermatology aspirants — case-based, fun, and high-retention.',
+      'Designing an interactive learning experience for dermatology aspirants: case-based, fun, and easy to remember.',
   },
 ];
 
@@ -61,8 +61,8 @@ export default function Journey() {
 
   // placeholders (wire later)
   const stats = {
-    publications: '—',
-    collaborations: '—',
+    publications: 'TBC',
+    collaborations: 'TBC',
     activeBuilds: '2',
     currentPath: 'IMT 1',
   };
@@ -74,7 +74,7 @@ export default function Journey() {
           <p className={styles.kicker}>Journey</p>
           <h2 className={styles.title}>Progress, in two lenses.</h2>
           <p className={styles.lead}>
-            Follow the live clinical rotations — and the broader professional journey across
+            Follow the live clinical rotations, and the broader professional journey across
             research, AI, and education.
           </p>
         </header>
@@ -112,7 +112,7 @@ export default function Journey() {
                   <div className={styles.nowTop}>
                     <div>
                       <p className={styles.nowLabel}>Current Rotation</p>
-                      <h3 className={styles.nowTitle}>{current?.title ?? '—'}</h3>
+                      <h3 className={styles.nowTitle}>{current?.title ?? 'Between rotations'}</h3>
                       <p className={styles.nowRange}>
                         {current ? formatRange(current.start, current.end) : 'Not in range'}
                       </p>
@@ -130,7 +130,9 @@ export default function Journey() {
                   <div className={styles.nextRow}>
                     <span className={styles.nextLabel}>Next:</span>
                     <span className={styles.nextValue}>
-                      {next ? `${next.title} · ${formatRange(next.start, next.end)}` : '—'}
+                      {next
+                        ? `${next.title} · ${formatRange(next.start, next.end)}`
+                        : 'To be confirmed'}
                     </span>
                   </div>
                 </div>
@@ -196,12 +198,12 @@ export default function Journey() {
 
             <div className={styles.sideBlock}>
               <span className={styles.sideLabel}>Clinical (Now)</span>
-              <p className={styles.sideText}>{current?.title ?? '—'}</p>
+              <p className={styles.sideText}>{current?.title ?? 'Between rotations'}</p>
             </div>
 
             <div className={styles.sideBlock}>
               <span className={styles.sideLabel}>Clinical (Next)</span>
-              <p className={styles.sideText}>{next?.title ?? '—'}</p>
+              <p className={styles.sideText}>{next?.title ?? 'To be confirmed'}</p>
             </div>
 
             <div className={styles.sideBlock}>

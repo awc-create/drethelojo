@@ -44,7 +44,7 @@ export default function Projects() {
           <p className={styles.kicker}>Projects</p>
           <h2 className={styles.title}>Where research becomes impact.</h2>
           <p className={styles.lead}>
-            Active builds alongside training — focused on dermatology AI, and education through
+            Active builds alongside training, focused on dermatology AI, and education through
             interactive learning.
           </p>
         </header>

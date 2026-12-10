@@ -74,7 +74,7 @@ export function useContentBlock<K extends ContentKey>(key: K) {
       const json = (await res.json()) as BlockResponse<K>;
       if (!res.ok || !json.ok) throw new Error(json.error ?? 'Save failed');
       apply(json);
-      toast.success('Saved', { description: 'Your changes are live on the site.' });
+      toast.success('Saved', { description: 'Your changes are now on the site.' });
       return true;
     } catch (err) {
       toast.error('Could not save', {
@@ -97,7 +97,7 @@ export function useContentBlock<K extends ContentKey>(key: K) {
       const json = (await res.json()) as BlockResponse<K>;
       if (!res.ok || !json.ok) throw new Error(json.error ?? 'Reset failed');
       apply(json);
-      toast.success('Restored the original content');
+      toast.success('Back to the original');
     } catch (err) {
       toast.error('Could not restore', {
         description: err instanceof Error ? err.message : 'Please try again.',

@@ -39,5 +39,5 @@ export function formatMonthYear(d: string) {
 }
 
 export function formatRange(start: string, end: string) {
-  return `${formatMonthYear(start)} — ${formatMonthYear(end)}`;
+  return `${formatMonthYear(start)} to ${formatMonthYear(end)}`;
 }

@@ -1,5 +1,5 @@
 // src/lib/storage.ts
-// Hetzner Object Storage (S3-compatible) — same setup as the other AWC sites.
+// Hetzner Object Storage (S3-compatible): same setup as the other AWC sites.
 import {
   DeleteObjectCommand,
   ListObjectsV2Command,

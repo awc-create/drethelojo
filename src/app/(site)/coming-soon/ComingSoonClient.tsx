@@ -39,7 +39,7 @@ export default function ComingSoonClient() {
       });
 
       if (!res.ok) {
-        setError('Not quite — try again.');
+        setError('Not quite. Try again.');
         setLoading(false);
         return;
       }

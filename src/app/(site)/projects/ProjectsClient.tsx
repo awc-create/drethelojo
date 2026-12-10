@@ -62,7 +62,7 @@ export default function ProjectsClient({ initialProjects }: Props) {
         <p className={styles.kicker}>Projects</p>
         <h1 className={styles.title}>Builds that support clinical growth.</h1>
         <p className={styles.lead}>
-          A curated view of active work across AI, education, and clinical training — with links,
+          A curated view of active work across AI, education, and clinical training, with links,
           notes, and progress.
         </p>
       </header>

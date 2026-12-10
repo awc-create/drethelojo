@@ -1,5 +1,5 @@
 // src/content/index.ts
-// Registry of every editable content block. The values here are the defaults —
+// Registry of every editable content block. The values here are the defaults:
 // the admin panel saves overrides to the database (ContentBlock table).
 import { HERO, type HeroContent } from './hero';
 import { ABOUT, type AboutContent } from './about';

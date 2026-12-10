@@ -41,7 +41,7 @@ function notReady() {
     {
       ok: false,
       error:
-        'Media storage is not connected yet. You can still paste an image link, or ask Adnan to switch uploads on.',
+        "Uploads aren't switched on yet. You can still paste an image link, or ask Adnan to turn uploads on.",
     },
     { status: 503 }
   );
@@ -92,7 +92,7 @@ export async function POST(req: Request) {
     }
     if (file.size > rule.max) {
       return NextResponse.json(
-        { ok: false, error: `That file is too large — max ${rule.max / MB}MB.` },
+        { ok: false, error: `That file is too big. The limit is ${rule.max / MB}MB.` },
         { status: 400 }
       );
     }

@@ -5,7 +5,7 @@ import { useContent } from '@/components/content/ContentProvider';
 
 export default function Contact() {
   const CONTACT = useContent('contact');
-  const mailto = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Enquiry — Dr Ethel Ojo')}`;
+  const mailto = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Enquiry for Dr Ethel Ojo')}`;
 
   return (
     <section className={styles.section} aria-label="Contact">

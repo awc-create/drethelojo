@@ -32,7 +32,7 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
     tag: 'Research',
     title: 'Research & Publications',
     detail:
-      'Contributing to collaborative papers and leading original work — focused on dermatology outcomes and evidence-based care.',
+      'Contributing to collaborative papers and leading original work, focused on dermatology outcomes and evidence-based care.',
   },
   {
     year: 'Project',
@@ -46,7 +46,7 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
     tag: 'Education',
     title: 'Teaching Escape Room App',
     detail:
-      'Designing an interactive learning experience for dermatology aspirants — case-based, fun, and high-retention.',
+      'Designing an interactive learning experience for dermatology aspirants: case-based, fun, and easy to remember.',
   },
 ];
 
@@ -115,7 +115,7 @@ export default function JourneyClient() {
               <div className={styles.nowTop}>
                 <div>
                   <p className={styles.nowLabel}>Current Rotation</p>
-                  <h2 className={styles.nowTitle}>{current?.title ?? '—'}</h2>
+                  <h2 className={styles.nowTitle}>{current?.title ?? 'Between rotations'}</h2>
                   <p className={styles.nowRange}>
                     {current ? formatRange(current.start, current.end) : 'Not in range'}
                   </p>
@@ -133,7 +133,9 @@ export default function JourneyClient() {
               <div className={styles.nextRow}>
                 <span className={styles.nextLabel}>Next:</span>
                 <span className={styles.nextValue}>
-                  {next ? `${next.title} · ${formatRange(next.start, next.end)}` : '—'}
+                  {next
+                    ? `${next.title} · ${formatRange(next.start, next.end)}`
+                    : 'To be confirmed'}
                 </span>
               </div>
             </div>

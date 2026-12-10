@@ -18,9 +18,14 @@ function cookieDomain(host: string): string | undefined {
 }
 
 export async function GET(req: NextRequest) {
-  const host = req.headers.get('x-forwarded-host') ?? req.headers.get('host') ?? '';
-  const home = new URL('/', req.nextUrl);
-  const domain = cookieDomain(host.split(',')[0].trim());
+  const host = (req.headers.get('x-forwarded-host') ?? req.headers.get('host') ?? '')
+    .split(',')[0]
+    .trim();
+  // Build the redirect from the public host: req.nextUrl is the container's
+  // internal address (0.0.0.0:3000) behind Traefik/Cloudflare.
+  const proto = (req.headers.get('x-forwarded-proto') ?? 'https').split(',')[0].trim();
+  const home = host ? new URL('/', `${proto}://${host}`) : new URL('/', req.nextUrl);
+  const domain = cookieDomain(host);
 
   if (req.nextUrl.searchParams.get('forget')) {
     const res = NextResponse.redirect(home);
@@ -31,7 +36,7 @@ export async function GET(req: NextRequest) {
   const kind = deviceLockEnabled() ? matchKey(req.nextUrl.searchParams.get('key') ?? '') : null;
   if (!kind) {
     // A wrong key looks exactly like the site being offline
-    return new NextResponse(lockedPageHtml(host.split(',')[0].trim().replace(/:\d+$/, '')), {
+    return new NextResponse(lockedPageHtml(host.replace(/:\d+$/, '')), {
       status: 404,
       headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
     });

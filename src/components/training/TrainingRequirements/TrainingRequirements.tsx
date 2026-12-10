@@ -21,7 +21,7 @@ export default function TrainingRequirements() {
       <div className={styles.block}>
         <span className={styles.label}>Competitiveness</span>
         <p className={styles.text}>
-          Dermatology is highly competitive — portfolio strength and commitment evidence matter.
+          Dermatology is highly competitive, so portfolio strength and commitment evidence matter.
         </p>
       </div>
 

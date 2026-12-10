@@ -74,8 +74,8 @@ export default function OverviewSection() {
             {greeting()}, <em>{firstName}</em>.
           </h1>
           <p className={ui.lead}>
-            Everything on your site lives here. Edit a section, press{' '}
-            <strong>Save &amp; publish</strong>, and it&apos;s live straight away.
+            Pick something to change from the menu. When you press{' '}
+            <strong>Save &amp; publish</strong>, it goes live on your site straight away.
           </p>
         </div>
         <a className={cx(ui.btn, ui.primary)} href={siteUrl} target="_blank" rel="noreferrer">
@@ -85,8 +85,8 @@ export default function OverviewSection() {
 
       {!storageReady ? (
         <div className={ui.notice}>
-          Photo and PDF uploads aren&apos;t connected yet — you can still paste image links anywhere
-          you see an image field.
+          Photo and PDF uploads aren&apos;t switched on yet. You can still paste an image link into
+          any image field.
         </div>
       ) : null}
 
@@ -109,7 +109,7 @@ export default function OverviewSection() {
       <div className={o.split}>
         <div className={ui.card}>
           <h3 className={ui.cardTitle}>Pages</h3>
-          <p className={ui.cardHint}>Words and images on your main pages.</p>
+          <p className={ui.cardHint}>The words and photos on your main pages.</p>
           <ul className={o.rows}>
             {PAGES.map((pg) => {
               const b = byKey.get(pg.key);
@@ -128,7 +128,7 @@ export default function OverviewSection() {
 
         <div className={ui.card}>
           <h3 className={ui.cardTitle}>Recent edits</h3>
-          <p className={ui.cardHint}>The last things you saved.</p>
+          <p className={ui.cardHint}>What you changed most recently.</p>
           {recent.length ? (
             <ul className={o.timeline}>
               {recent.map((b) => (
@@ -144,9 +144,7 @@ export default function OverviewSection() {
               ))}
             </ul>
           ) : (
-            <p className={ui.meta}>
-              Nothing saved yet — your site is showing its original content.
-            </p>
+            <p className={ui.meta}>You haven&apos;t saved any changes yet.</p>
           )}
         </div>
       </div>

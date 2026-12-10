@@ -4,6 +4,7 @@ port: 3000
 
 domains:
   prod: drethelojo.com
+  admin: admin.drethelojo.com
   aliases: recipes.drethelojo.com
 
 deploy_targets:
@@ -11,4 +12,4 @@ deploy_targets:
   dev: vercel
   preview: vercel
 
-db: none
+pgadmin_subdomain: db

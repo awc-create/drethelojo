@@ -5,7 +5,7 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import styles from './Journey.module.scss';
 
-import { CLINICAL_ROTATIONS } from '@/content/clinicalTimeline';
+import { useContent } from '@/components/content/ContentProvider';
 import { formatRange, getTimelineState } from '@/lib/timeline';
 
 type Milestone = {
@@ -49,11 +49,12 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
 type TabKey = 'clinical' | 'professional';
 
 export default function Journey() {
+  const CLINICAL_ROTATIONS = useContent('rotations');
   const [tab, setTab] = useState<TabKey>('clinical');
 
   const { items, currentIndex, current, next, progress } = useMemo(
     () => getTimelineState(CLINICAL_ROTATIONS),
-    []
+    [CLINICAL_ROTATIONS]
   );
 
   const progressPct = Math.round(progress * 100);

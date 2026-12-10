@@ -5,9 +5,10 @@ import TrainingHero from '@/components/training/TrainingHero/TrainingHero';
 import TrainingTimeline from '@/components/training/TrainingTimeline/TrainingTimeline';
 import TrainingRequirements from '@/components/training/TrainingRequirements/TrainingRequirements';
 
-import { TRAINING_PATHWAY } from '@/content/trainingPathway';
+import { useContent } from '@/components/content/ContentProvider';
 
 export default function TrainingClient() {
+  const TRAINING_PATHWAY = useContent('training');
   return (
     <main className={styles.page}>
       <TrainingHero />

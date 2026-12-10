@@ -1,7 +1,8 @@
 // src/app/research/page.tsx
 import ResearchClient from './ResearchClient';
-import { PUBLICATIONS } from '@/content/publications';
+import { getContent } from '@/lib/content';
 
-export default function ResearchPage() {
-  return <ResearchClient initialPublications={PUBLICATIONS} />;
+export default async function ResearchPage() {
+  const publications = await getContent('publications');
+  return <ResearchClient initialPublications={publications} />;
 }

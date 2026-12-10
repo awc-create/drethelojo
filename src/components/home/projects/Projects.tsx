@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import styles from './Projects.module.scss';
-import { PROJECTS } from '@/content/projects';
+import { useContent } from '@/components/content/ContentProvider';
 import type { Project, ProjectStatus } from '@/content/projects';
 
 function statusTone(status: ProjectStatus) {
@@ -32,6 +32,7 @@ function primaryCta(p: Project): { href: string; label: string; external?: boole
 }
 
 export default function Projects() {
+  const PROJECTS = useContent('projects');
   // Home should “tease”, so show a small curated set
   const featured = PROJECTS.filter((p) => p.featured).slice(0, 2);
   const shown = featured.length ? featured : PROJECTS.slice(0, 2);

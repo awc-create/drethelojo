@@ -4,7 +4,8 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import styles from './Research.module.scss';
 
-import { PUBLICATIONS, type Publication } from '@/content/publications';
+import type { Publication } from '@/content/publications';
+import { useContent } from '@/components/content/ContentProvider';
 
 type FilterKey = 'All' | 'First author' | 'Co-author' | 'Journal' | 'Abstract' | 'Poster' | 'AI';
 
@@ -34,12 +35,13 @@ function isNonEmptyString(v: unknown): v is string {
 }
 
 export default function Research() {
+  const PUBLICATIONS = useContent('publications');
   const [filter, setFilter] = useState<FilterKey>('All');
 
   const items = useMemo(() => {
     const filtered = PUBLICATIONS.filter((p) => matchesFilter(p, filter));
     return filtered.sort((a, b) => b.year - a.year);
-  }, [filter]);
+  }, [filter, PUBLICATIONS]);
 
   return (
     <section className={styles.section} aria-label="Research highlights">

@@ -1,8 +1,8 @@
 import FaqClient from './FaqClient';
 
 export const metadata = {
-  title: 'FAQs',
-  description: 'Get answers to common questions about our services.',
+  title: 'FAQs | Dr Ethel Ojo',
+  description: 'Answers to common questions.',
 };
 
 export default function FaqPage() {

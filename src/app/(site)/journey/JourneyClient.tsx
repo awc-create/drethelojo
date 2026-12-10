@@ -4,12 +4,11 @@
 import { useMemo, useState } from 'react';
 import styles from './page.module.scss';
 
-import { CLINICAL_ROTATIONS } from '@/content/clinicalTimeline';
+import { useContent } from '@/components/content/ContentProvider';
 import { formatRange, getTimelineState } from '@/lib/timeline';
 
 // ✅ Milestones strip
 import MilestonesStrip from '@/components/journey/MilestonesStrip/MilestonesStrip';
-import { JOURNEY_MILESTONES } from '@/content/journeyMilestones';
 
 type TabKey = 'clinical' | 'professional';
 
@@ -52,11 +51,13 @@ const PROFESSIONAL_MILESTONES: Milestone[] = [
 ];
 
 export default function JourneyClient() {
+  const CLINICAL_ROTATIONS = useContent('rotations');
+  const JOURNEY_MILESTONES = useContent('milestones');
   const [tab, setTab] = useState<TabKey>('clinical');
 
   const { items, currentIndex, current, next, progress } = useMemo(
     () => getTimelineState(CLINICAL_ROTATIONS),
-    []
+    [CLINICAL_ROTATIONS]
   );
 
   const progressPct = Math.round(progress * 100);

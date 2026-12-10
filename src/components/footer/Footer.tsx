@@ -1,10 +1,43 @@
 'use client';
 
 import Link from 'next/link';
-import { FaFacebookF, FaTwitter, FaInstagram } from 'react-icons/fa';
+import type { IconType } from 'react-icons';
+import {
+  FaFacebookF,
+  FaGlobe,
+  FaInstagram,
+  FaLinkedinIn,
+  FaRegEnvelope,
+  FaXTwitter,
+  FaYoutube,
+} from 'react-icons/fa6';
+import { SiGooglescholar, SiOrcid, SiResearchgate } from 'react-icons/si';
 import styles from './Footer.module.scss';
+import { useContent } from '@/components/content/ContentProvider';
+import { SOCIAL_PLATFORMS, type SocialPlatform } from '@/content/footer';
+
+const ICONS: Record<SocialPlatform, IconType> = {
+  linkedin: FaLinkedinIn,
+  x: FaXTwitter,
+  instagram: FaInstagram,
+  facebook: FaFacebookF,
+  youtube: FaYoutube,
+  scholar: SiGooglescholar,
+  orcid: SiOrcid,
+  researchgate: SiResearchgate,
+  email: FaRegEnvelope,
+  website: FaGlobe,
+};
+
+function hrefFor(platform: SocialPlatform, href: string) {
+  if (platform === 'email' && !href.startsWith('mailto:')) return `mailto:${href}`;
+  return href;
+}
 
 const Footer: React.FC = () => {
+  const footer = useContent('footer');
+  const socials = footer.socials.filter((s) => s.href.trim());
+
   return (
     <footer className={styles.footer}>
       <div className={styles.container}>
@@ -16,39 +49,30 @@ const Footer: React.FC = () => {
           <Link href="/contact">Contact</Link>
         </nav>
 
-        {/* Social Icons */}
-        <div className={styles.socialIcons}>
-          <a href="#" aria-label="Facebook">
-            <FaFacebookF />
-          </a>
-          {/* Example:
-          <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <FaFacebookF />
-          </a>
-          */}
-
-          <a href="#" aria-label="Twitter">
-            <FaTwitter />
-          </a>
-          {/* Example:
-          <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-            <FaTwitter />
-          </a>
-          */}
-
-          <a href="#" aria-label="Instagram">
-            <FaInstagram />
-          </a>
-          {/* Example:
-          <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <FaInstagram />
-          </a>
-          */}
-        </div>
+        {/* Social Icons (managed in the admin panel) */}
+        {socials.length ? (
+          <div className={styles.socialIcons}>
+            {socials.map(({ platform, href }, i) => {
+              const Icon = ICONS[platform] ?? FaGlobe;
+              const label = SOCIAL_PLATFORMS.find((p) => p.value === platform)?.label ?? platform;
+              const external = platform !== 'email';
+              return (
+                <a
+                  key={`${platform}-${i}`}
+                  href={hrefFor(platform, href)}
+                  aria-label={label}
+                  {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
+                  <Icon />
+                </a>
+              );
+            })}
+          </div>
+        ) : null}
 
         {/* Copyright */}
         <p className={styles.copyright}>
-          &copy; {new Date().getFullYear()} YourSite. All rights reserved.
+          &copy; {new Date().getFullYear()} {footer.ownerName}. All rights reserved.
         </p>
 
         {/* Credit */}

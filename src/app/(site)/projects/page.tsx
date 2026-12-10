@@ -1,6 +1,7 @@
 import ProjectsClient from './ProjectsClient';
-import { PROJECTS } from '@/content/projects';
+import { getContent } from '@/lib/content';
 
-export default function ProjectsPage() {
-  return <ProjectsClient initialProjects={PROJECTS} />;
+export default async function ProjectsPage() {
+  const projects = await getContent('projects');
+  return <ProjectsClient initialProjects={projects} />;
 }

@@ -1,9 +1,10 @@
 'use client';
 
 import styles from './Contact.module.scss';
-import { CONTACT } from '@/content/contact';
+import { useContent } from '@/components/content/ContentProvider';
 
 export default function Contact() {
+  const CONTACT = useContent('contact');
   const mailto = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Enquiry — Dr Ethel Ojo')}`;
 
   return (

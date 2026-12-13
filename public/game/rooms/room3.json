@@ -1,22 +1,397 @@
 {
   "id": "room3",
-  "title": "Room 3 — Patient Files Archive",
-  "background": "",
+  "title": "Treatment Tower",
+  "background": "/rooms/room3-dispensary.webp",
+  "code": "1952",
+  "codeOrder": [
+    "matching",
+    "potency",
+    "ladder",
+    "dispense"
+  ],
+  "nextRoom": "room2",
+  "timeLimit": 600,
+  "codeHint": "The year an ointment called compound F first calmed inflamed skin, and topical therapy was born.",
+  "codeStory": "1952. Sulzberger and Witten report that an ointment called compound F, hydrocortisone, clears inflamed skin in nineteen patients within a week.\n\nIt is still described as the single greatest advance in the treatment of skin disease. Every tube on that potency chart descends from it, and so does every argument about using too much or too little.\n\nSee it (1865), understand it (1928), treat it (1952). That is the whole arc of modern dermatology, and you have just walked through it.",
+  "puzzles": [
+    {
+      "id": "matching",
+      "kind": "match",
+      "title": "Amara's Treatment Plan",
+      "rewardDigit": "1",
+      "intro": "Each part of Amara's skin needs something different. Pair each problem with the right step.",
+      "leftHeading": "Amara's skin",
+      "rightHeading": "Treatment",
+      "pairs": [
+        {
+          "left": "Dry skin everywhere, every day",
+          "right": "Emollient generously and often, even when clear",
+          "explain": "Emollients underpin everything else and continue even when the skin looks clear."
+        },
+        {
+          "left": "A mild flare on her cheeks",
+          "right": "Mild corticosteroid: hydrocortisone 1%",
+          "explain": "Facial skin absorbs more steroid, so the face gets mild potency. A moderate one is used there only for a few days in a severe flare."
+        },
+        {
+          "left": "A moderate flare on her arms and legs",
+          "right": "Moderate corticosteroid, such as clobetasone butyrate 0.05%",
+          "explain": "Match the potency to the severity at each body site."
+        },
+        {
+          "left": "Thickened, lichenified patches on her wrists",
+          "right": "Potent corticosteroid for a short course",
+          "explain": "Severe, thickened eczema on the body can need a potent steroid for short periods. Not on a child's face or neck without specialist advice."
+        },
+        {
+          "left": "Patches that keep flaring in the same places",
+          "right": "Steroid on two days a week to prevent flares",
+          "explain": "For frequent flares at the same sites, using the steroid on two consecutive days each week can stop flares rather than chasing them."
+        },
+        {
+          "left": "Itch keeping her awake during a flare",
+          "right": "A 7 to 14 day trial of a sedating antihistamine",
+          "explain": "Only for sleep disturbance during a flare, and only short term. Non-sedating antihistamines don't help eczema itch."
+        },
+        {
+          "left": "Weeping, crusted patches, but she is well in herself",
+          "right": "Continue emollient and steroid; no routine antibiotic",
+          "explain": "Eczema is often colonised and weeps in flares. NICE advises against routine antibiotics if the child is not systemically unwell."
+        },
+        {
+          "left": "Painful punched-out erosions, and she is suddenly unwell",
+          "right": "Same-day specialist care and aciclovir: eczema herpeticum",
+          "explain": "Eczema herpeticum is a dermatological emergency. Start aciclovir and arrange same-day assessment."
+        },
+        {
+          "left": "Bath time with bubble bath and soap",
+          "right": "Swap soap for an emollient wash",
+          "explain": "Soaps, bubble baths and detergents strip the skin barrier; an emollient used as a soap substitute protects it."
+        }
+      ]
+    },
+    {
+      "id": "potency",
+      "kind": "quiz",
+      "title": "The Potency Chart",
+      "rewardDigit": "9",
+      "prompt": "What is the right call?",
+      "questions": [
+        {
+          "stem": "Amara's mum was given a tube from the top of the potency chart for Amara's cheeks, and is frightened to use it.",
+          "swatch": "#e8574a",
+          "swatchLabel": "Very potent",
+          "choices": [
+            "Use it sparingly: potency is what settles a flare",
+            "Swap to a mild corticosteroid for the face",
+            "Stop all topical steroids and use emollient alone",
+            "Halve the strength by mixing it with emollient"
+          ],
+          "answerIdx": 1,
+          "explain": "A child's face needs a mild corticosteroid. Very potent steroids are not for a child's face. Her mum's caution is right, but stopping all steroid would leave the flare untreated.",
+          "whyWrong": [
+            "Very potent steroid on a child's face risks thinning and other side effects.",
+            "",
+            "An active flare needs anti-inflammatory treatment, not emollient alone.",
+            "Diluting doesn't reliably reduce potency, and it confuses the dose."
+          ]
+        },
+        {
+          "stem": "The thick, lichenified patch on Amara's wrist has not moved after two weeks of a moderate corticosteroid applied properly.",
+          "image": "skin-thickness.webp",
+          "choices": [
+            "Continue for another eight weeks",
+            "Switch to a mild corticosteroid",
+            "Step up to a potent corticosteroid for a short course",
+            "Start an oral corticosteroid"
+          ],
+          "answerIdx": 2,
+          "explain": "Thickened skin on the body needs more potency. A short course of a potent steroid is appropriate, with review. Not on her face or neck.",
+          "whyWrong": [
+            "Eight more weeks of an inadequate treatment means eight more weeks of itch.",
+            "Stepping down would make a resistant patch worse.",
+            "",
+            "Oral steroids cause rebound flares and are not used for chronic childhood eczema."
+          ]
+        },
+        {
+          "stem": "Mum asks how much cream one fingertip unit actually is.",
+          "image": "ftu-diagram.webp",
+          "choices": [
+            "Enough to cover one adult palm",
+            "Enough to cover two adult palms",
+            "Enough to cover an entire arm",
+            "Exactly one gram"
+          ],
+          "answerIdx": 1,
+          "explain": "One fingertip unit, squeezed from fingertip to the first crease, is about 0.5 g and covers an area of two adult palms. Under-dosing is a common reason eczema seems resistant.",
+          "whyWrong": [
+            "That's half the area. One fingertip unit covers two adult palms.",
+            "",
+            "A whole arm needs several fingertip units.",
+            "One fingertip unit is about half a gram."
+          ]
+        },
+        {
+          "stem": "Mum admits she has been using Amara's potent cream on her own face for months. She now has clustered red papules around her mouth, sparing a rim of skin at the lip margin.",
+          "image": "perioral-sparing.webp",
+          "choices": [
+            "Increase the potency to settle it",
+            "Stop the corticosteroid and expect a flare before it settles",
+            "Add a topical antifungal",
+            "Continue unchanged and review in three months"
+          ],
+          "answerIdx": 1,
+          "explain": "Steroid-induced perioral dermatitis. The steroid has to stop; it will flare first, then settle, sometimes with other treatment. A reminder that prescriptions are for the person they were written for.",
+          "whyWrong": [
+            "More steroid is what caused this. It would feed the cycle.",
+            "",
+            "This isn't a fungal infection.",
+            "Continuing the steroid keeps the problem going."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ladder",
+      "kind": "sequence",
+      "title": "Amara's Escalation",
+      "rewardDigit": "5",
+      "intro": "Amara's treatment history has been jumbled. Put the steps back in the order they should happen.",
+      "steps": [
+        "Emollients, generously and often, whatever else is happening",
+        "Add a mild topical corticosteroid to actively inflamed skin",
+        "Step up the corticosteroid potency for resistant or thickened sites on the body",
+        "Add a topical calcineurin inhibitor for the face and neck when steroids are not enough",
+        "Check adherence and the amount used before considering systemic treatment or phototherapy"
+      ],
+      "explain": "The last step is the one most often skipped. Before escalating beyond creams, check Amara is actually getting enough: the commonest cause of 'resistant' eczema is a small tube that lasted far too long."
+    },
+    {
+      "id": "dispense",
+      "kind": "bottles",
+      "title": "The Controlled Cupboard",
+      "rewardDigit": "2",
+      "heading": "A decision for the specialist",
+      "question": "Amara's face and neck still flare despite regular emollient and a mild steroid used properly. She is 7. What do you prescribe?",
+      "choices": [
+        "Clobetasol\npropionate 0.05%",
+        "Betamethasone\nvalerate 0.1%",
+        "Topical calcineurin\ninhibitor",
+        "Oral\nprednisolone"
+      ],
+      "correctIdx": 2,
+      "explain": "A topical calcineurin inhibitor. NICE recommends tacrolimus as a second-line option for moderate to severe eczema not controlled by the strongest topical steroid suitable for the child's age and body site. The 0.03% ointment is licensed from 2 years, and it should be started by someone experienced in treating eczema, which is why it sits in your cupboard. Clobetasol and betamethasone are too strong for a child's face, and oral prednisolone is not used for chronic childhood eczema."
+    }
+  ],
+  "objects": [
+    {
+      "id": "cd_cabinet",
+      "x": 990,
+      "y": 60,
+      "w": 140,
+      "h": 150,
+      "texture": "cd-cabinet-room3.webp",
+      "unlockedTexture": "cd-cabinet-open-room3.webp",
+      "depth": 6
+    },
+    {
+      "id": "keycard",
+      "x": 688,
+      "y": 352,
+      "w": 78,
+      "h": 78,
+      "texture": "keycard-room3.webp",
+      "takenTexture": "keycard-empty-room3.webp",
+      "hideWhenTaken": "keycard",
+      "depth": 7
+    }
+  ],
   "hotspots": [
     {
-      "id": "timeline",
-      "label": "Scrambled Timeline",
-      "x": 220, "y": 160, "w": 240, "h": 180,
+      "id": "shelves",
+      "label": "Dispensary shelves",
+      "x": 30,
+      "y": 45,
+      "w": 570,
+      "h": 275,
       "action": {
-        "type": "dialog",
-        "text": "Arrange: Itch → Erythematous plaques → Topical steroid → Secondary infection → Antibiotic → Resolution.\n(Use the timeline puzzle scene in next iteration.)"
+        "type": "puzzle",
+        "puzzle": "matching"
       }
     },
     {
-      "id": "safe",
-      "label": "Digital Safe",
-      "x": 560, "y": 160, "w": 220, "h": 180,
-      "action": { "type": "keypad", "code": "4589", "to": "room4" }
+      "id": "potency_chart",
+      "label": "Potency chart",
+      "view": true,
+      "card": {
+        "title": "Topical corticosteroid potency",
+        "subtitle": "UK classes (BNF), weakest to strongest",
+        "rows": [
+          {
+            "mark": "1",
+            "color": "#8fae7c",
+            "label": "Mild",
+            "detail": "Hydrocortisone 0.5% to 2.5%"
+          },
+          {
+            "mark": "2",
+            "color": "#c9b44a",
+            "label": "Moderate",
+            "detail": "Clobetasone butyrate 0.05%"
+          },
+          {
+            "mark": "3",
+            "color": "#de8f3f",
+            "label": "Potent",
+            "detail": "Betamethasone valerate 0.1%, mometasone furoate 0.1%"
+          },
+          {
+            "mark": "4",
+            "color": "#c9473f",
+            "label": "Very potent",
+            "detail": "Clobetasol propionate 0.05%"
+          }
+        ],
+        "note": "Strength comes from the molecule, not the percentage on the tube."
+      },
+      "x": 672,
+      "y": 30,
+      "w": 163,
+      "h": 150,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "potency"
+      }
+    },
+    {
+      "id": "escalation_chart",
+      "label": "Escalation poster",
+      "view": true,
+      "card": {
+        "title": "Topical therapy escalation",
+        "subtitle": "Amara's eczema ladder",
+        "rows": [
+          {
+            "mark": "1",
+            "color": "#7f9f6c",
+            "label": ""
+          },
+          {
+            "mark": "2",
+            "color": "#5f8c7a",
+            "label": ""
+          },
+          {
+            "mark": "3",
+            "color": "#4f6f95",
+            "label": ""
+          },
+          {
+            "mark": "4",
+            "color": "#5b5291",
+            "label": ""
+          },
+          {
+            "mark": "5",
+            "color": "#6d4a7f",
+            "label": ""
+          }
+        ],
+        "note": "Someone has peeled the labels off the steps and mixed them up."
+      },
+      "x": 862,
+      "y": 55,
+      "w": 83,
+      "h": 105,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "ladder"
+      }
+    },
+    {
+      "id": "keycard",
+      "label": "Dispensary keycard",
+      "x": 692,
+      "y": 372,
+      "w": 70,
+      "h": 58,
+      "action": {
+        "type": "pickup",
+        "item": "keycard",
+        "text": "A dispensary keycard. Someone left it on the bench."
+      }
+    },
+    {
+      "id": "cd_cabinet",
+      "label": "Controlled drugs cupboard",
+      "x": 990,
+      "y": 60,
+      "w": 140,
+      "h": 150,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "dispense",
+        "requiresItem": "keycard",
+        "lockedText": "Locked, and the keypad isn't the answer. This one wants a card.",
+        "unlockedText": "The lock releases: tap again to open the cupboard."
+      }
+    },
+    {
+      "id": "formulary",
+      "label": "British National Formulary",
+      "view": true,
+      "card": {
+        "title": "British National Formulary",
+        "subtitle": "Topical corticosteroids: historical note",
+        "text": "The formulary is open at the topical corticosteroids chapter. Someone has underlined a line in the historical note:\n\n\"Before compound F, inflamed skin was managed with tar, sulphur and patience.\"\n\nIn the margin, in pencil: \"the door wants the year it changed\"."
+      },
+      "x": 565,
+      "y": 348,
+      "w": 95,
+      "h": 55,
+      "action": {
+        "type": "dialog",
+        "item": "hint",
+        "text": "The formulary is open at the topical corticosteroids chapter. Someone has underlined a line in the historical note:\n\n\"Before compound F, inflamed skin was managed with tar, sulphur and patience.\"\n\nIn the margin, in pencil: \"the door wants the year it changed\"."
+      }
+    },
+    {
+      "id": "trolley",
+      "label": "Dressings trolley",
+      "x": 1015,
+      "y": 375,
+      "w": 115,
+      "h": 195,
+      "action": {
+        "type": "dialog",
+        "text": "Gauze, tape, and a stack of dressing packs. Nothing here needs a prescription, and nothing here opens a door."
+      }
+    },
+    {
+      "id": "keypad",
+      "label": "Door keypad",
+      "x": 1200,
+      "y": 185,
+      "w": 36,
+      "h": 52,
+      "action": {
+        "type": "keypad"
+      }
     }
-  ]
+  ],
+  "story": {
+    "episode": "ROOM 03",
+    "title": "TREATMENT TOWER",
+    "setting": "The children's eczema clinic. Wednesday afternoon.",
+    "role": "You are the Consultant Paediatric Dermatologist.",
+    "patient": "Amara B., 7",
+    "paragraphs": [
+      "Amara is seven, and cannot remember a night she slept through without scratching.",
+      "Her eczema began when she was a baby. Her GP has done what they should: emollients, hydrocortisone, then a stronger cream for her arms.",
+      "But her face and neck still flare, and now she is missing school.",
+      "You can start treatments a GP would not, and decide when creams are no longer enough.",
+      "Her mum has brought every tube from the bathroom cabinet."
+    ]
+  }
 }

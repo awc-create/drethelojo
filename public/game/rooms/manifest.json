@@ -1,0 +1,187 @@
+{
+  "_note": "The catalogue the main menu renders. Adding a room is a JSON edit. Nothing in TypeScript changes. `id` is the room JSON filename and must stay stable; `n` is curriculum position and can be reordered freely. Set status to \"ready\" once the room JSON and its background exist.",
+  "sections": [
+    {
+      "id": "core",
+      "label": "Core rooms",
+      "note": "Four rooms, ten minutes on the clock in each"
+    },
+    {
+      "id": "expansion",
+      "label": "Expansion rooms",
+      "note": "Eight further topics from the teaching plan"
+    },
+    {
+      "id": "finale",
+      "label": "Final challenge",
+      "note": "One master lock, opened with clues carried from every room"
+    },
+    {
+      "id": "modes",
+      "label": "Other modes",
+      "note": "Not escape rooms: different shapes of practice"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room1",
+      "section": "core",
+      "n": 1,
+      "title": "The Rash Room",
+      "topic": "Morphology & diagnosis",
+      "year": "1865",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "ready"
+    },
+    {
+      "id": "room4",
+      "section": "core",
+      "n": 2,
+      "title": "Lesion Lab",
+      "topic": "Benign vs malignant · ABCDE · dermoscopy",
+      "year": "1985",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "ready"
+    },
+    {
+      "id": "room3",
+      "section": "core",
+      "n": 3,
+      "title": "Treatment Tower",
+      "topic": "Topical therapy",
+      "year": "1952",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "ready"
+    },
+    {
+      "id": "room2",
+      "section": "core",
+      "n": 4,
+      "title": "Microbe Mayhem",
+      "topic": "Infection & organisms",
+      "year": "1928",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "ready"
+    },
+    {
+      "id": "room5",
+      "section": "expansion",
+      "n": 5,
+      "title": "Patch Test Parlour",
+      "topic": "Allergic & contact dermatitis",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room6",
+      "section": "expansion",
+      "n": 6,
+      "title": "The Sun Lab",
+      "topic": "Photodermatology & UV damage",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room7",
+      "section": "expansion",
+      "n": 7,
+      "title": "Dermatopathology Dungeon",
+      "topic": "Histology & biopsy",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room8",
+      "section": "expansion",
+      "n": 8,
+      "title": "Genetic Skin Lab",
+      "topic": "Genodermatoses",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room9",
+      "section": "expansion",
+      "n": 9,
+      "title": "Wound Ward",
+      "topic": "Ulcers & chronic lesions",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room10",
+      "section": "expansion",
+      "n": 10,
+      "title": "Drug Reaction Room",
+      "topic": "Cutaneous adverse reactions",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room11",
+      "section": "expansion",
+      "n": 11,
+      "title": "Paediatric Pavilion",
+      "topic": "Childhood skin conditions",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room12",
+      "section": "expansion",
+      "n": 12,
+      "title": "Cosmetic Clinic Crisis",
+      "topic": "Aesthetic dermatology",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "room13",
+      "section": "expansion",
+      "n": 13,
+      "title": "The Immunology Vault",
+      "topic": "Autoimmune blistering & connective tissue disease",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    },
+    {
+      "id": "portal",
+      "section": "finale",
+      "n": 14,
+      "title": "The Patient Portal Lock",
+      "topic": "Decode one master code from every room you've escaped",
+      "minutes": 10,
+      "puzzles": 4,
+      "status": "planned"
+    }
+  ],
+  "modes": [
+    {
+      "id": "rounds",
+      "section": "modes",
+      "label": "Derm Rounds",
+      "topic": "Case-based scenarios and rapid-fire decisions",
+      "status": "planned"
+    },
+    {
+      "id": "revision",
+      "section": "modes",
+      "label": "Revision Deck",
+      "topic": "Everything you got wrong, gathered in one place",
+      "status": "planned"
+    }
+  ]
+}

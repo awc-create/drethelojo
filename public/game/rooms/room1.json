@@ -1,35 +1,448 @@
 {
   "id": "room1",
-  "title": "Room 1 — Dermatology Clinic",
+  "title": "The Rash Room",
   "background": "/rooms/room1-clinic.webp",
-  "_codeNote": "Keypad code 1840 = lesion(1) + patient(8) + riddle(4) + cabinet(0). Must stay in sync with QUIZ_DIGITS/CODE_ORDER in src/state/GameState.ts.",
+  "code": "1865",
+  "codeOrder": [
+    "lesion",
+    "patient",
+    "riddle",
+    "cabinet"
+  ],
+  "nextRoom": "room4",
+  "timeLimit": 600,
+  "codeHint": "The year the first photographic atlas of skin disease was published. Dermatology's first true teaching images.",
+  "codeStory": "1865. Alexander Balmanno Squire publishes the first photographic atlas of skin disease at the British Hospital for Diseases of the Skin: twelve albumen prints, hand-coloured, each beside its case notes.\n\nBefore this, students learned morphology from paintings an artist had interpreted. Afterwards they learned it from the patient. Dermatology became the specialty that teaches by looking, which is why you have spent ten minutes doing exactly that.",
+  "puzzles": [
+    {
+      "id": "lesion",
+      "kind": "quiz",
+      "title": "Jordan's Photos",
+      "rewardDigit": "1",
+      "prompt": "What does this photo show?",
+      "imageDir": "lesions",
+      "questions": [
+        {
+          "stem": "Photo 1: a teenager's forehead and cheeks with blackheads, whiteheads, red papules and pustules. Greasy skin, no scale. Jordan's own patches are scaly and sit on his elbows.",
+          "image": "dist-acne.webp",
+          "choices": [
+            "Rosacea",
+            "Seborrhoeic dermatitis",
+            "Acne vulgaris",
+            "Bacterial folliculitis"
+          ],
+          "answerIdx": 2,
+          "explain": "Acne vulgaris. Comedones (blackheads and whiteheads) are the defining lesion, and nothing else on this list makes them. Jordan has no comedones and his lesions are scaly plaques on extensor surfaces, so this is not his rash.",
+          "whyWrong": [
+            "Rosacea has no comedones: that single feature separates them.",
+            "Seborrhoeic dermatitis is greasy and scaly, but not comedonal or pustular.",
+            "",
+            "Folliculitis is uniform pustules around hairs, with no comedones."
+          ]
+        },
+        {
+          "stem": "Photo 2: sharply edged red plaques with thick silvery scale over the elbows and knees. Lifting the scale leaves pinpoint bleeding. The nails are finely pitted. Jordan rolls up his sleeves: it looks the same.",
+          "image": "dist-psoriasis.webp",
+          "choices": [
+            "Plaque psoriasis",
+            "Discoid eczema",
+            "Tinea corporis",
+            "Atopic eczema"
+          ],
+          "answerIdx": 0,
+          "explain": "Plaque psoriasis, and this is Jordan's diagnosis. Sharp edges, silvery scale, extensor sites and nail pitting together are classic. Pinpoint bleeding when scale is lifted (Auspitz sign) comes from dilated capillaries close to the surface.",
+          "whyWrong": [
+            "",
+            "Discoid eczema is coin-shaped and often weepy or crusted, without thick silvery scale.",
+            "Tinea has an active scaly edge with central clearing, usually one or a few rings.",
+            "Atopic eczema favours the flexures, not the extensor elbows and knees."
+          ]
+        },
+        {
+          "stem": "Photo 3: ill-defined pink patches with greasy, yellowish scale in the nasolabial folds, the eyebrows and along the hairline. Jordan asks whether this is the same thing, on the face.",
+          "image": "dist-seb-derm.webp",
+          "choices": [
+            "Plaque psoriasis",
+            "Rosacea",
+            "Contact dermatitis",
+            "Seborrhoeic dermatitis"
+          ],
+          "answerIdx": 3,
+          "explain": "Seborrhoeic dermatitis: ill-defined, greasy, yellow scale in sebaceous areas. Psoriasis can reach the hairline, but its plaques are sharply edged with dry silvery scale. The two can overlap on the face ('sebopsoriasis'), which is why the scale is the clue.",
+          "whyWrong": [
+            "Psoriasis plaques are sharply edged with dry, silvery scale, not ill-defined and greasy.",
+            "Rosacea is redness, flushing and papules on the convexities, not scale in the folds.",
+            "Contact dermatitis follows where something touched the skin, not the sebaceous areas.",
+            ""
+          ]
+        },
+        {
+          "stem": "Photo 4: a sharply bordered itchy rash of tiny blisters, exactly beneath a new watch strap, appearing two days after it was first worn. Jordan wonders if his new washing powder caused his plaques.",
+          "image": "dist-contact-wrist.webp",
+          "choices": [
+            "Urticaria",
+            "Allergic contact dermatitis",
+            "Cellulitis",
+            "Atopic eczema"
+          ],
+          "answerIdx": 1,
+          "explain": "Allergic contact dermatitis: a rash that copies the exact shape of the contact, 48 to 72 hours after exposure. Jordan's symmetrical plaques on both elbows and knees, present for six months, do not follow any contact pattern.",
+          "whyWrong": [
+            "Urticarial weals come and go within hours and don't trace an object's outline.",
+            "",
+            "Cellulitis is hot, tender, spreading redness, not a sharply outlined itchy patch.",
+            "Atopic eczema follows the flexures, not the outline of a watch strap."
+          ]
+        },
+        {
+          "stem": "Photo 5, found when he searched 'rash after fever': a baby who had three days of high fever. As the fever broke, a blanching pink rash appeared on the trunk. The baby is alert and feeding.",
+          "image": "roseola-timeline.webp",
+          "choices": [
+            "Measles",
+            "Roseola infantum",
+            "Scarlet fever",
+            "Rubella"
+          ],
+          "answerIdx": 1,
+          "explain": "Roseola infantum (HHV-6). The giveaway is the timing: the rash arrives as the fever goes. Measles rash peaks with the fever in an unwell child. Nothing to do with Jordan, but a useful one to recognise.",
+          "whyWrong": [
+            "In measles the rash comes with the fever, in a miserable child with cough and red eyes.",
+            "",
+            "Scarlet fever brings a sandpaper rash with sore throat and fever together.",
+            "Rubella's rash comes with mild fever and swollen glands behind the ears."
+          ]
+        },
+        {
+          "stem": "Photo 6: one oval scaly patch on the trunk, followed ten days later by smaller oval patches across the back, their long axes following the skin lines.",
+          "image": "pityriasis-rosea-pattern.webp",
+          "choices": [
+            "Tinea corporis",
+            "Guttate psoriasis",
+            "Pityriasis rosea",
+            "Nummular eczema"
+          ],
+          "answerIdx": 2,
+          "explain": "Pityriasis rosea: a herald patch, then a 'Christmas tree' spread along the skin lines, settling by itself over 6 to 12 weeks. Worth knowing for Jordan: guttate psoriasis is the one that erupts as small drops after a strep throat.",
+          "whyWrong": [
+            "Tinea has a raised scaly edge with central clearing and no herald-then-spread pattern.",
+            "Guttate psoriasis is many small drop-like papules, often after a strep throat, without a herald patch.",
+            "",
+            "Nummular eczema is coin-shaped, itchy and often crusted, not along the skin lines."
+          ]
+        },
+        {
+          "stem": "Photo 7: itchy raised weals over the trunk and limbs. Each one fades completely within a few hours and leaves no mark, though new ones keep appearing. Jordan's plaques have stayed in the same places for months.",
+          "image": "urticaria-timeline.webp",
+          "choices": [
+            "Urticaria",
+            "Erythema multiforme",
+            "Allergic contact dermatitis",
+            "Cellulitis"
+          ],
+          "answerIdx": 0,
+          "explain": "Urticaria. Individual weals last less than 24 hours and leave normal skin behind. Jordan's plaques have not moved in six months, which is the opposite of urticaria.",
+          "whyWrong": [
+            "",
+            "Erythema multiforme lesions stay fixed for days and have a target pattern.",
+            "Contact dermatitis stays where the trigger touched and lasts days.",
+            "Cellulitis is a single hot, tender, spreading area that doesn't fade within hours."
+          ]
+        },
+        {
+          "stem": "Photo 8: intensely itchy, flat-topped violet papules on the inner wrists, crossed by fine white lace-like lines. Like psoriasis, it can appear along a scratch.",
+          "image": "wickham-striae.webp",
+          "choices": [
+            "Plaque psoriasis",
+            "Lichen planus",
+            "Atopic eczema",
+            "Scabies"
+          ],
+          "answerIdx": 1,
+          "explain": "Lichen planus: purple, pruritic, polygonal, planar papules on the flexor wrists, with Wickham's striae. Check the mouth for white lacy patches. Both lichen planus and psoriasis show the Koebner phenomenon, so 'appears in scratches' does not separate them; colour and site do.",
+          "whyWrong": [
+            "Psoriasis plaques are red with silvery scale on the extensors, not violet papules on the inner wrists.",
+            "",
+            "Atopic eczema is poorly defined and dry, without violet flat-topped papules or lacy lines.",
+            "Scabies shows burrows in the finger webs, not violet papules with white lines."
+          ]
+        }
+      ],
+      "intro": "Jordan has printed eight photos he found online. Name what each one shows, and decide whether it is his rash."
+    },
+    {
+      "id": "patient",
+      "kind": "quiz",
+      "title": "Jordan's Consultation",
+      "rewardDigit": "8",
+      "questions": [
+        {
+          "stem": "His fingernails show fine pitting and some lifting at the tips. Putting the history, the plaques and the nails together, what is the diagnosis?",
+          "image": "nail-psoriasis.webp",
+          "choices": [
+            "Psoriasis",
+            "Seborrhoeic dermatitis",
+            "Atopic dermatitis",
+            "Tinea corporis"
+          ],
+          "answerIdx": 0,
+          "explain": "Psoriasis. Nail changes such as pitting and lifting occur in around half of people with psoriasis, and are more common in those who also have psoriatic arthritis, which matters for Jordan's fingers.",
+          "whyWrong": [
+            "",
+            "Seborrhoeic dermatitis doesn't pit the nails or make thick plaques on the elbows.",
+            "Atopic eczema favours the flexures and rarely pits the nails like this.",
+            "Tinea can damage nails, but it thickens and discolours them rather than pitting them."
+          ]
+        },
+        {
+          "stem": "Jordan asks whether the cream you are about to prescribe will cure it for good.",
+          "choices": [
+            "Explain that psoriasis is a long-term condition that comes and goes:\nit can be controlled, but not cured",
+            "Reassure him that one course of cream will cure it permanently",
+            "Advise him to stop all his current treatments immediately",
+            "Tell him to avoid emollients altogether"
+          ],
+          "answerIdx": 0,
+          "explain": "Psoriasis is chronic and relapsing. Setting that expectation now prevents the disappointment that drives people to give up treatment. Emollients stay useful alongside active treatment.",
+          "whyWrong": [
+            "",
+            "Promising a cure sets him up to feel the treatment has failed at the first flare.",
+            "Nothing he is using is harmful. Stopping everything removes the partial benefit he has.",
+            "Emollients soften scale and reduce itch; they are part of good care, not a problem."
+          ]
+        },
+        {
+          "stem": "He asks whether anything he is doing might be making it worse.",
+          "choices": [
+            "Nothing is known to provoke it: flares are random",
+            "Stress, throat infections, some medicines, alcohol, smoking and injury to the skin can all provoke flares",
+            "Only diet affects it",
+            "Only cold weather affects it"
+          ],
+          "answerIdx": 1,
+          "explain": "Recognised triggers include stress, streptococcal throat infection (classically guttate flares), skin injury (the Koebner phenomenon), alcohol, smoking and medicines such as lithium, beta-blockers and antimalarials. Giving Jordan this list gives him some control.",
+          "whyWrong": [
+            "Telling him flares are random takes away the control he could have over known triggers.",
+            "",
+            "Diet has a weak link at most; it is not the only factor and not the main one.",
+            "Cold, dry weather can worsen it, but it is one of many triggers."
+          ]
+        },
+        {
+          "stem": "He mentions an hour of stiffness in his fingers every morning for months, and one finger has recently swollen up like a sausage.",
+          "image": "dactylitis.webp",
+          "choices": [
+            "Reassure him: joint pain is unrelated to skin disease",
+            "Suggest simple painkillers and review in a year",
+            "Screen with a validated tool such as PEST and refer to rheumatology now",
+            "Wait until the skin clears, then reassess"
+          ],
+          "answerIdx": 2,
+          "explain": "NICE advises using a validated tool such as PEST in primary care and referring to a rheumatologist as soon as psoriatic arthritis is suspected. A sausage finger (dactylitis) and morning stiffness lasting over half an hour are inflammatory features. The referral is yours to make as his GP; disease-modifying treatment is rheumatology's decision.",
+          "whyWrong": [
+            "Psoriatic arthritis is common in psoriasis, particularly with nail disease. These symptoms are linked.",
+            "A year's delay risks permanent joint damage that early treatment can prevent.",
+            "",
+            "The joints and skin are treated separately; clearing the skin will not protect the joints."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riddle",
+      "kind": "quiz",
+      "title": "Jordan's Year",
+      "rewardDigit": "6",
+      "questions": [
+        {
+          "title": "Visit 2: his daughter's itch",
+          "stem": "Jordan brings his 6-year-old daughter, Mia. Mia has had an itchy rash since infancy in the creases of her elbows and knees, where the skin is dry and thickened from rubbing. Both parents have hay fever. Jordan asks if Mia can use his psoriasis cream.",
+          "image": "dist-atopic-eczema.webp",
+          "choices": [
+            "Allergic contact dermatitis",
+            "Atopic eczema",
+            "Plaque psoriasis",
+            "Scabies"
+          ],
+          "answerIdx": 1,
+          "explain": "Atopic eczema: itchy since infancy, in the flexures, thickened by rubbing, with a family history of atopy. It is a different disease from Jordan's, and Jordan's potent cream is not for Mia. A child needs her own emollient and a corticosteroid matched to her age and to each body site.",
+          "whyWrong": [
+            "Contact dermatitis follows an exposure; this has been present since infancy in the flexures.",
+            "",
+            "Psoriasis favours the extensors with thick silvery scale. Mia's is in the creases.",
+            "Scabies starts suddenly with burrows in the finger webs, not a lifelong flexural rash."
+          ]
+        },
+        {
+          "title": "Visit 3: the ring that got worse",
+          "stem": "Jordan found a new itchy ring on his waist and put his potent psoriasis cream on it for six weeks. It is now larger, the scale has gone, the raised edge has blurred and it itches more.",
+          "image": "tinea-incognito.webp",
+          "choices": [
+            "A psoriasis flare needing a stronger steroid",
+            "Steroid-modified tinea (tinea incognito)",
+            "Plaque psoriasis",
+            "Discoid lupus erythematosus"
+          ],
+          "answerIdx": 1,
+          "explain": "Tinea incognito. A steroid damps the inflammation but feeds the fungus, so the ring spreads and loses its tell-tale edge. Take skin scrapings, stop the steroid and treat with an antifungal. The lesson for Jordan: his steroid is for psoriasis, not for any new rash.",
+          "whyWrong": [
+            "A stronger steroid would make this worse. Ask why it spread under treatment.",
+            "",
+            "Psoriasis would usually improve with a potent steroid, not spread and lose its scale.",
+            "Discoid lupus scars and favours the face and scalp in sun-exposed skin."
+          ]
+        },
+        {
+          "title": "Visit 4: the face that flushes",
+          "stem": "Jordan worries his psoriasis has spread to his face. There is persistent redness across his cheeks and nose, with papules and pustules, and flushing after alcohol, hot drinks and sunshine. There are no comedones and no silvery scale.",
+          "image": "rosacea-vs-acne.webp",
+          "choices": [
+            "Acne vulgaris",
+            "Rosacea",
+            "Seborrhoeic dermatitis",
+            "Systemic lupus erythematosus"
+          ],
+          "answerIdx": 1,
+          "explain": "Rosacea: central facial redness, flushing triggers, papules and pustules without comedones. It is not psoriasis, and topical steroids make rosacea worse, so his psoriasis treatment must stay off his face.",
+          "whyWrong": [
+            "Acne needs comedones, and there are none.",
+            "",
+            "Seborrhoeic dermatitis is greasy scale in the folds, not flushing and pustules.",
+            "Lupus spares the nasolabial folds and doesn't make pustules."
+          ]
+        },
+        {
+          "title": "Visit 5: the colour that left",
+          "stem": "Jordan notices sharply edged patches of complete colour loss on the backs of his hands and around his mouth. The surface is normal, with no scale. Under a Wood's lamp the patches glow chalk-white.",
+          "image": "vitiligo-woods.webp",
+          "choices": [
+            "Vitiligo",
+            "Pityriasis versicolor",
+            "Pityriasis alba",
+            "Post-inflammatory hypopigmentation"
+          ],
+          "answerIdx": 0,
+          "explain": "Vitiligo: complete pigment loss with a normal surface, accentuated under Wood's light. Autoimmune conditions tend to cluster, so it is worth asking about symptoms of thyroid disease.",
+          "whyWrong": [
+            "",
+            "Pityriasis versicolor has fine scale and incomplete pigment loss.",
+            "Pityriasis alba is faint, scaly and incomplete, usually in children's faces.",
+            "Post-inflammatory change follows previous rash and is partial, not chalk-white."
+          ]
+        },
+        {
+          "title": "Visit 6: three rings",
+          "stem": "Two weeks after a cold sore, Jordan develops round lesions on the backs of both hands and forearms. Each has a dusky centre, a pale middle ring and a red rim. They have not changed for four days. His mouth and eyes are unaffected.",
+          "image": "target-lesion.webp",
+          "choices": [
+            "Urticaria",
+            "Erythema multiforme",
+            "Erythema migrans",
+            "Granuloma annulare"
+          ],
+          "answerIdx": 1,
+          "explain": "Erythema multiforme, most often triggered by herpes simplex. Lesions are fixed for days, unlike urticaria's hours. Without mucosal involvement it is usually self-limiting; widespread blistering or sore mouth and eyes would need urgent assessment.",
+          "whyWrong": [
+            "Urticarial weals fade within hours; these have been fixed for four days.",
+            "",
+            "Erythema migrans is a single expanding ring after a tick bite.",
+            "Granuloma annulare rings are smooth and slow, without a dusky centre."
+          ]
+        },
+        {
+          "title": "Visit 7: two smooth patches",
+          "stem": "Jordan has two round, smooth bald patches on his scalp. The skin is normal: no scale, no redness, no scarring. At the edges are short broken hairs that narrow towards the scalp. He is sure his psoriasis caused it.",
+          "image": "exclamation-hair.webp",
+          "choices": [
+            "Tinea capitis",
+            "Alopecia areata",
+            "Trichotillomania",
+            "Discoid lupus erythematosus"
+          ],
+          "answerIdx": 1,
+          "explain": "Alopecia areata: smooth, non-scarring patches with exclamation-mark hairs at the edge. Scalp psoriasis causes thick scale on red skin, and the hair over it usually stays.",
+          "whyWrong": [
+            "Tinea capitis is scaly and inflamed, usually in children.",
+            "",
+            "Trichotillomania leaves broken hairs of different lengths and no exclamation-mark hairs.",
+            "Discoid lupus scars the scalp, leaving shiny skin with no follicles."
+          ]
+        }
+      ],
+      "prompt": "What is the diagnosis?",
+      "intro": "The noticeboard holds Jordan's notes from the year that followed. Each visit brought something new."
+    },
+    {
+      "id": "cabinet",
+      "kind": "bottles",
+      "title": "Jordan's Prescription",
+      "rewardDigit": "5",
+      "heading": "The medicine cabinet",
+      "question": "Jordan's plaques are thick, sharply edged and limited to his elbows and knees. As his GP, what do you prescribe first?",
+      "choices": [
+        "Potent topical corticosteroid\n+ vitamin D analogue",
+        "Mild topical corticosteroid\nalone",
+        "Oral terbinafine",
+        "Oral flucloxacillin"
+      ],
+      "correctIdx": 0,
+      "explain": "NICE recommends a potent corticosteroid once daily plus vitamin D or a vitamin D analogue once daily, applied separately (one in the morning, one in the evening) for up to 4 weeks, with a review at 4 weeks. A mild steroid is too weak for thick limb plaques. An antifungal or antibiotic treats neither the scale nor the inflammation."
+    }
+  ],
+  "objects": [
+    {
+      "id": "cabinet",
+      "x": 30,
+      "y": 120,
+      "w": 280,
+      "h": 143,
+      "texture": "cabinet-room1.webp",
+      "unlockedTexture": "cabinet-open-room1.webp",
+      "depth": 6
+    },
+    {
+      "id": "hidden_key",
+      "x": 888,
+      "y": 410,
+      "w": 64,
+      "h": 46,
+      "texture": "keycard-room1.webp",
+      "takenTexture": "keycard-empty-room1.webp",
+      "hideWhenTaken": "keycard",
+      "depth": 7
+    }
+  ],
   "hotspots": [
     {
       "id": "keypad",
       "label": "Door keypad",
-      "x": 1105,
-      "y": 171,
-      "w": 74,
-      "h": 93,
-      "action": { "type": "keypad", "code": "1840", "to": "room2" }
+      "x": 995,
+      "y": 262,
+      "w": 50,
+      "h": 73,
+      "action": {
+        "type": "keypad"
+      }
     },
     {
       "id": "patient_chart",
       "label": "Patient chart",
-      "x": 641,
-      "y": 400,
-      "w": 112,
-      "h": 48,
+      "x": 650,
+      "y": 405,
+      "w": 130,
+      "h": 52,
       "action": {
         "type": "patient",
+        "puzzle": "patient",
         "patient": {
           "name": "Jordan K.",
           "age": 34,
-          "gender": "Female",
+          "gender": "Male",
+          "photo": "lesions/dist-psoriasis.webp",
           "symptoms": [
             "Scaly plaques on the extensor elbows and knees",
             "Mild pruritus",
-            "Fine pitting of several fingernails"
+            "Fine pitting of several fingernails",
+            "Morning stiffness of the fingers lasting about an hour"
           ],
           "onset": "Gradual",
           "duration": "6 months",
@@ -40,58 +453,76 @@
             "rr": "14",
             "spo2": "99%"
           },
-          "notes": "Family history of psoriasis in mother and maternal uncle. No systemic symptoms, no joint pain. Has tried an over-the-counter emollient with partial relief."
+          "notes": "Family history of psoriasis in his mother and maternal uncle. No systemic upset. Has tried an over-the-counter emollient with partial relief. His fingers have felt stiff and sore for about an hour each morning for the past few months, and one finger has recently swollen."
         }
       }
     },
     {
       "id": "lesion_photo",
       "label": "Framed lesion photo",
-      "x": 441,
-      "y": 72,
-      "w": 194,
-      "h": 178,
+      "view": true,
+      "x": 460,
+      "y": 55,
+      "w": 290,
+      "h": 210,
       "action": {
-        "type": "inspect",
-        "text": "A teaching frame of close-up clinical photographs."
+        "type": "puzzle",
+        "puzzle": "lesion"
       }
     },
     {
       "id": "hidden_key",
       "label": "Check under the trolley",
-      "x": 637,
-      "y": 451,
-      "w": 48,
-      "h": 36,
+      "x": 888,
+      "y": 410,
+      "w": 64,
+      "h": 46,
       "action": {
         "type": "pickup",
         "item": "keycard",
-        "text": "You feel something taped underneath — a small keycard."
+        "text": "You feel something taped underneath, a small keycard."
       }
     },
     {
       "id": "cabinet",
       "label": "Wall medicine cabinet",
-      "x": 143,
-      "y": 223,
-      "w": 157,
-      "h": 200,
+      "x": 30,
+      "y": 120,
+      "w": 280,
+      "h": 143,
       "action": {
-        "type": "cabinet_puzzle",
-        "title": "Drug cupboard"
+        "type": "puzzle",
+        "puzzle": "cabinet",
+        "requiresItem": "keycard",
+        "lockedText": "The cabinet is locked. You need a keycard.",
+        "unlockedText": "The cabinet clicks open: tap it again to look inside."
       }
     },
     {
       "id": "medical_riddle",
       "label": "Riddle noticeboard",
-      "x": 370,
-      "y": 279,
-      "w": 82,
-      "h": 71,
+      "x": 785,
+      "y": 375,
+      "w": 105,
+      "h": 70,
       "action": {
-        "type": "riddle_quiz",
-        "title": "Medical Riddles — Clinic Cases"
+        "type": "puzzle",
+        "puzzle": "riddle"
       }
     }
-  ]
+  ],
+  "story": {
+    "episode": "ROOM 01",
+    "title": "THE RASH ROOM",
+    "setting": "Riverside Surgery. Monday, the last appointment of morning surgery.",
+    "role": "You are the GP Partner.",
+    "patient": "Jordan K., 34",
+    "paragraphs": [
+      "For six months, thick scaly patches have been spreading across Jordan's elbows and knees.",
+      "He tried a cream from the chemist. It helped, a little. Then his fingers began to ache every morning.",
+      "He has brought a folder of photos from the internet, a long list of questions, and ten minutes.",
+      "As his GP you can diagnose, prescribe and refer. Every answer in this room is a decision about Jordan.",
+      "Make the right ones, and the door will open."
+    ]
+  }
 }

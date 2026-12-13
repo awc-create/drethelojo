@@ -1,0 +1,464 @@
+{
+  "id": "room4",
+  "title": "Lesion Lab",
+  "background": "/rooms/room4-lesionlab.webp",
+  "code": "1985",
+  "codeOrder": [
+    "triage",
+    "abcde",
+    "dermoscopy",
+    "pathway"
+  ],
+  "nextRoom": "room3",
+  "timeLimit": 600,
+  "codeHint": "The year four letters taught the world how to look at a mole.",
+  "codeStory": "1985. Kopf, Friedman and Rigel at NYU publish 'Early Detection of Malignant Melanoma' in CA: A Cancer Journal for Clinicians, and give the world A, B, C, D. E for Evolving came later from the same group.\n\nBefore it, early melanoma was something only dermatologists recognised. After it, a GP, a nurse, a pharmacist or a patient in a bathroom mirror could raise the alarm. No drug in this building has saved more lives than four letters people could remember.\n\nSee it (1865), understand it (1928), treat it (1952), catch it early (1985).",
+  "puzzles": [
+    {
+      "id": "triage",
+      "kind": "sort",
+      "title": "Frank's Skin Check",
+      "rewardDigit": "1",
+      "intro": "You examine all of Frank's skin, not only the mole he was sent with. Nine findings. Sort them by what they turned out to be.",
+      "categories": [
+        "Benign",
+        "Premalignant",
+        "Malignant"
+      ],
+      "items": [
+        {
+          "label": "A warty, greasy, stuck-on plaque on his back",
+          "category": "Benign",
+          "explain": "Seborrhoeic keratosis: warty, greasy and 'stuck on'. Common and harmless with age."
+        },
+        {
+          "label": "A firm nodule on his shin that dimples inwards when pinched",
+          "category": "Benign",
+          "explain": "Dermatofibroma: firm, and dimples inwards when squeezed (the dimple sign)."
+        },
+        {
+          "label": "Small bright red dome-shaped papules scattered on his trunk",
+          "category": "Benign",
+          "explain": "Cherry angioma: small bright red papules that multiply with age. Benign."
+        },
+        {
+          "label": "Rough, gritty patches on his bald scalp, easier to feel than to see",
+          "category": "Premalignant",
+          "explain": "Actinic keratoses: sun damage on a bald scalp, rough to touch. A small proportion progress to squamous cell carcinoma."
+        },
+        {
+          "label": "A well-defined scaly red plaque on his lower leg, slowly enlarging for years",
+          "category": "Premalignant",
+          "explain": "Bowen's disease: squamous cell carcinoma confined to the epidermis. Treatable before it invades."
+        },
+        {
+          "label": "A slowly spreading, irregular brown patch on his cheek",
+          "category": "Premalignant",
+          "explain": "Lentigo maligna: melanoma in situ on chronically sun-damaged skin. It needs treatment before it becomes invasive."
+        },
+        {
+          "label": "A pearly nodule with a rolled edge and fine vessels beside his nose",
+          "category": "Malignant",
+          "explain": "Basal cell carcinoma: pearly, rolled edge, fine surface vessels. Slow-growing and locally destructive."
+        },
+        {
+          "label": "A fast-growing crusted nodule on the rim of his ear",
+          "category": "Malignant",
+          "explain": "Squamous cell carcinoma: a fast-growing keratotic nodule on a sun-exposed ear. It can spread, so it is urgent."
+        },
+        {
+          "label": "The changing mole on his back that his wife noticed",
+          "category": "Malignant",
+          "explain": "Melanoma: the changing mole that brought him in. Histology confirms it."
+        }
+      ]
+    },
+    {
+      "id": "abcde",
+      "kind": "quiz",
+      "title": "The ABCDE Guide",
+      "rewardDigit": "9",
+      "prompt": "What does the rule actually say?",
+      "questions": [
+        {
+          "stem": "Frank asks how you can tell a mole is 'lopsided'. When you check his mole for asymmetry, what are you comparing?",
+          "image": "abcde-asymmetry.webp",
+          "choices": [
+            "Whether it sits symmetrically on the body",
+            "Whether one half would match the other if folded across any axis",
+            "Whether it is perfectly circular",
+            "Whether it is the same colour as the moles nearby"
+          ],
+          "answerIdx": 1,
+          "explain": "Asymmetry means the two halves don't match in shape, colour or structure when the lesion is folded along any axis. Frank's mole fails this test.",
+          "whyWrong": [
+            "Position on the body doesn't matter; it's the lesion's own halves.",
+            "",
+            "Benign moles are often oval rather than circular. Matching halves is what counts.",
+            "Comparing with other moles is a different test (the 'ugly duckling' sign)."
+          ]
+        },
+        {
+          "stem": "The edge of Frank's mole is notched on one side and fades into the surrounding skin on the other. Which description should raise concern?",
+          "image": "abcde-border.webp",
+          "choices": [
+            "Smooth and clearly defined all the way round",
+            "Ragged, notched, or fading imperceptibly into normal skin",
+            "Slightly raised above the surrounding skin",
+            "Surrounded by a pale halo"
+          ],
+          "answerIdx": 1,
+          "explain": "An irregular border, whether notched, ragged or blurred into normal skin, suggests uneven growth. A smooth, crisp edge is reassuring.",
+          "whyWrong": [
+            "A smooth, defined edge is the reassuring version.",
+            "",
+            "Being raised says nothing about the border.",
+            "A pale halo (halo naevus) is usually a benign immune reaction."
+          ]
+        },
+        {
+          "stem": "Frank's mole contains mid-brown, dark brown, black and a small area of pink. How should the colour be read?",
+          "image": "abcde-colour.webp",
+          "choices": [
+            "Reassuring: brown is the expected colour for a mole",
+            "Concerning: several distinct shades within one lesion",
+            "Only concerning if the whole lesion is black",
+            "Only concerning if it is red"
+          ],
+          "answerIdx": 1,
+          "explain": "Several colours in one lesion, especially black, blue-grey, red or white, suggest uneven melanocyte activity and regression. Colour variation scores as a major feature on the weighted 7-point checklist.",
+          "whyWrong": [
+            "Brown alone is reassuring; four shades in one lesion is not.",
+            "",
+            "A uniformly black lesion can be benign. Variation is the warning sign.",
+            "Red is one warning colour, but the mix of colours is the point."
+          ]
+        },
+        {
+          "stem": "Frank's mole measures 5 mm, under the 6 mm diameter threshold, but his wife's photos show it has changed shape over three months.",
+          "image": "abcde-diameter.webp",
+          "choices": [
+            "Reassure: under 6 mm doesn't meet the criteria",
+            "Reassure, and review in a year",
+            "Assess it as suspicious regardless of size",
+            "Measure again in six months and decide then"
+          ],
+          "answerIdx": 2,
+          "explain": "Size is the weakest criterion. Early melanomas are often under 6 mm, and change in shape, size or colour outweighs diameter. On the weighted 7-point checklist, change scores 2 while size of 7 mm or more scores only 1.",
+          "whyWrong": [
+            "Small melanomas exist. A changing lesion is suspicious whatever its size.",
+            "A year's wait could let a melanoma grow thicker, and thickness drives prognosis.",
+            "",
+            "Six months is too long when change has already been documented."
+          ]
+        },
+        {
+          "stem": "Of the five criteria, which one brought Frank to clinic, and is most often the feature that brings a melanoma to attention?",
+          "image": "abcde-evolving.webp",
+          "choices": [
+            "Asymmetry",
+            "Border",
+            "Colour",
+            "Evolving"
+          ],
+          "answerIdx": 3,
+          "explain": "Evolving: change in size, shape, colour or symptoms. It is what patients and their families notice, which is exactly how Frank's wife found it.",
+          "whyWrong": [
+            "Asymmetry matters, but people rarely notice it themselves.",
+            "Border changes are subtle until they are advanced.",
+            "Colour matters, but change over time is what most often prompts a visit.",
+            ""
+          ]
+        }
+      ],
+      "intro": "Apply the ABCDE rule to the mole on Frank's back."
+    },
+    {
+      "id": "dermoscopy",
+      "kind": "quiz",
+      "title": "Under the Dermatoscope",
+      "rewardDigit": "8",
+      "prompt": "What does that finding mean?",
+      "questions": [
+        {
+          "stem": "Under the dermatoscope, Frank's back mole shows a confluent blue-white structureless area over part of it.",
+          "image": "derm-blue-white-veil.webp",
+          "choices": [
+            "A benign feature caused by trapped keratin",
+            "A feature strongly associated with melanoma",
+            "Diagnostic of a blue naevus and nothing else",
+            "An artefact of the contact fluid"
+          ],
+          "answerIdx": 1,
+          "explain": "A blue-white veil reflects melanin deep in the skin under thickened epidermis. In a changing lesion it is a strong pointer to invasive melanoma.",
+          "whyWrong": [
+            "Keratin produces milia-like cysts and comedo-like openings, not a blue-white veil.",
+            "",
+            "Blue naevi are uniformly blue and long-standing; a veil over part of a changing mole is different.",
+            "Contact fluid removes glare; it does not create a structured blue-white area."
+          ]
+        },
+        {
+          "stem": "A second mole on Frank's chest shows a pigment network that is evenly spaced and fades gradually at its edges.",
+          "image": "derm-network-typical.webp",
+          "choices": [
+            "Typical network: reassuring",
+            "Atypical network: concerning",
+            "Meaningless without a biopsy",
+            "Diagnostic of basal cell carcinoma"
+          ],
+          "answerIdx": 0,
+          "explain": "A regular network thinning out at the periphery is the pattern of a benign naevus. Document it on his body map; it doesn't need cutting out.",
+          "whyWrong": [
+            "",
+            "Atypical networks are irregular, with thick lines and abrupt edges.",
+            "Dermoscopy exists to avoid unnecessary biopsies. This pattern is reassuring.",
+            "Basal cell carcinomas lack a pigment network."
+          ]
+        },
+        {
+          "stem": "A pigmented patch on the sole of Frank's foot shows pigment running along the furrows of the skin markings, not on the ridges.",
+          "image": "derm-ridge-vs-furrow.webp",
+          "choices": [
+            "Parallel furrow pattern: typical of a benign acral naevus",
+            "Parallel ridge pattern: concerning for acral melanoma",
+            "Normal for any weight-bearing surface",
+            "A sign of haemorrhage into callus"
+          ],
+          "answerIdx": 0,
+          "explain": "On palms and soles, pigment in the furrows is the benign pattern; pigment on the ridges is the warning sign of acral melanoma. Frank's is in the furrows, so document and reassure.",
+          "whyWrong": [
+            "",
+            "The pigment here is in the furrows, not on the ridges. Check which is which.",
+            "Acral lesions have recognised benign and malignant patterns; this one is classifiable.",
+            "Haemorrhage looks red-black and globular, and grows out with the skin."
+          ]
+        },
+        {
+          "stem": "The clinical and dermoscopic findings make Frank's back lesion a likely melanoma. As his consultant dermatologist, what is your next step?",
+          "choices": [
+            "Refer him on to dermatology",
+            "Excise it whole with a 2 mm margin and a cuff of fat, for histology",
+            "Take a shave biopsy of the darkest area",
+            "Photograph it and review in three months"
+          ],
+          "answerIdx": 1,
+          "explain": "A suspected melanoma is excised whole with a 2 mm margin and a cuff of fat, so the pathologist can measure the full Breslow thickness. In general practice the right answer would be a suspected cancer referral, not excision. Here the decision is yours.",
+          "whyWrong": [
+            "He has already been referred, to you. This decision is now yours.",
+            "",
+            "A shave or partial biopsy can cut through the deepest part and under-stage the melanoma.",
+            "Waiting three months on a likely melanoma risks it thickening."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathway",
+      "kind": "sequence",
+      "title": "Frank's Pathway",
+      "rewardDigit": "5",
+      "intro": "Frank's notes were filed out of order. Put his care back in sequence.",
+      "steps": [
+        "GP refers on the suspected skin cancer pathway after a 7-point checklist score of 3 or more",
+        "Examine the whole skin, assess the lesion with dermoscopy, and photograph it",
+        "Excisional biopsy with a 2 mm margin, taking the full depth",
+        "Histology reports the Breslow thickness, and results are discussed at the skin cancer MDT",
+        "Wide local excision, with the margin set by the Breslow thickness"
+      ],
+      "explain": "His GP refers rather than cuts. You assess and take a narrow excision biopsy, because the full depth is needed to measure Breslow thickness. The MDT then uses that thickness to plan the wider excision and to decide whether further staging, such as sentinel lymph node biopsy, should be discussed."
+    }
+  ],
+  "objects": [
+    {
+      "id": "dermatoscope",
+      "x": 185,
+      "y": 322,
+      "w": 57,
+      "h": 78,
+      "texture": "dermatoscope-room4.webp",
+      "takenTexture": "dermatoscope-empty-room4.webp",
+      "hideWhenTaken": "dermatoscope",
+      "depth": 7
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "dermatoscope",
+      "label": "Dermatoscope",
+      "x": 185,
+      "y": 330,
+      "w": 57,
+      "h": 68,
+      "action": {
+        "type": "pickup",
+        "item": "dermatoscope",
+        "text": "You lift the dermatoscope out of its cradle. The light comes on."
+      }
+    },
+    {
+      "id": "abcde_poster",
+      "label": "ABCDE guide",
+      "view": true,
+      "card": {
+        "title": "ABCDE guide to melanoma",
+        "subtitle": "Five things to check on any pigmented lesion",
+        "rows": [
+          {
+            "mark": "A",
+            "color": "#6d8a5c",
+            "label": "Asymmetry"
+          },
+          {
+            "mark": "B",
+            "color": "#6d8a5c",
+            "label": "Border"
+          },
+          {
+            "mark": "C",
+            "color": "#6d8a5c",
+            "label": "Colour"
+          },
+          {
+            "mark": "D",
+            "color": "#6d8a5c",
+            "label": "Diameter"
+          },
+          {
+            "mark": "E",
+            "color": "#6d8a5c",
+            "label": "Evolving"
+          }
+        ],
+        "note": "The descriptions have faded. What does each letter actually ask you to look for?"
+      },
+      "x": 30,
+      "y": 32,
+      "w": 215,
+      "h": 285,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "abcde"
+      }
+    },
+    {
+      "id": "body_map",
+      "label": "Body map",
+      "view": true,
+      "x": 285,
+      "y": 25,
+      "w": 175,
+      "h": 240,
+      "action": {
+        "type": "dialog",
+        "text": "A blank body map, front and back, with a colour key: benign, atypical, melanoma, SCC/BCC, other.\n\nEvery mole a patient owns, mapped and dated. It is the only way to answer the question that actually matters, not \"does this look odd\" but \"did this look like that last year\"."
+      }
+    },
+    {
+      "id": "evolving",
+      "label": "Evolving over time",
+      "view": true,
+      "x": 508,
+      "y": 28,
+      "w": 295,
+      "h": 118,
+      "action": {
+        "type": "dialog",
+        "item": "hint",
+        "text": "Five photographs of the same lesion: baseline, 3, 6, 9 and 12 months. It widens, darkens and loses its edge across the sequence.\n\nSomeone has written underneath: \"E is the one the patient notices first.\"\n\nAnd in the corner, smaller: \"the door wants the year the letters were written\"."
+      }
+    },
+    {
+      "id": "trolley",
+      "label": "Derm-path trolley",
+      "x": 845,
+      "y": 358,
+      "w": 195,
+      "h": 258,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "triage"
+      }
+    },
+    {
+      "id": "magnifier",
+      "label": "Digital dermatoscope",
+      "x": 615,
+      "y": 165,
+      "w": 175,
+      "h": 255,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "dermoscopy",
+        "requiresItem": "dermatoscope",
+        "lockedText": "The screen is live but there's nothing to hold against the skin. Find the scope.",
+        "unlockedText": "Scope docked to the screen: tap again to look."
+      }
+    },
+    {
+      "id": "clipboard",
+      "label": "Patient record",
+      "view": true,
+      "card": {
+        "title": "Patient record",
+        "subtitle": "Skin cancer clinic",
+        "rows": [
+          {
+            "label": "Patient",
+            "detail": "Frank O., 74"
+          },
+          {
+            "label": "Occupation",
+            "detail": "Roofer for fifty years, rarely wore a hat"
+          },
+          {
+            "label": "Referred by",
+            "detail": "GP, on the suspected skin cancer pathway"
+          },
+          {
+            "label": "Concern",
+            "detail": "Mole on his back, changed over the last month. His wife noticed."
+          },
+          {
+            "label": "Plan",
+            "detail": ""
+          }
+        ],
+        "note": "The rest of his notes were filed out of order."
+      },
+      "x": 918,
+      "y": 30,
+      "w": 85,
+      "h": 140,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "pathway"
+      }
+    },
+    {
+      "id": "keypad",
+      "label": "Door keypad",
+      "x": 1066,
+      "y": 176,
+      "w": 36,
+      "h": 74,
+      "action": {
+        "type": "keypad"
+      }
+    }
+  ],
+  "story": {
+    "episode": "ROOM 02",
+    "title": "LESION LAB",
+    "setting": "The skin cancer clinic. Tuesday morning.",
+    "role": "You are the Consultant Dermatologist.",
+    "patient": "Frank O., 74",
+    "paragraphs": [
+      "Fifty years on rooftops, and never once a hat.",
+      "Last month Frank's wife saw that the mole on his back had changed. His GP scored it on the weighted 7-point checklist, and referred him on the suspected skin cancer pathway.",
+      "His GP was right not to cut it out. That decision belongs to you.",
+      "In this clinic you hold the dermatoscope and the scalpel, and you lead his cancer care.",
+      "But a man who has worked outdoors for fifty years rarely brings just one lesion."
+    ]
+  }
+}

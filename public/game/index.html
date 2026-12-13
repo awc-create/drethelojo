@@ -46,12 +46,9 @@
       #game {
         position: fixed;
         inset: 0;
-        /* respect notch/safe-area on iPhone X+ */
-        padding: env(safe-area-inset-top) env(safe-area-inset-right)
-                 env(safe-area-inset-bottom) env(safe-area-inset-left);
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        /* No padding: the game runs edge to edge. Padding here shrank the
+           canvas by the notch and nav-bar insets on each side. */
+        overflow: hidden;
         background: #050816;
       }
 
@@ -91,9 +88,9 @@
       }
       @keyframes spin { to { transform: rotate(360deg); } }
     </style>
-    <script type="module" crossorigin src="/game/assets/index-BD4I9K3f.js"></script>
+    <script type="module" crossorigin src="/game/assets/index-Bl3wOK51.js"></script>
     <link rel="modulepreload" crossorigin href="/game/assets/phaser-DFK5Ua9d.js">
-    <link rel="stylesheet" crossorigin href="/game/assets/index-DBCLkXW9.css">
+    <link rel="stylesheet" crossorigin href="/game/assets/index-Bh6smVRh.css">
   </head>
   <body>
     <div id="boot-screen">

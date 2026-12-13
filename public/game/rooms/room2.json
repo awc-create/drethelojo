@@ -1,31 +1,444 @@
 {
   "id": "room2",
-  "title": "Room 2 — The Lab",
-  "background": "",
+  "title": "Microbe Mayhem",
+  "background": "/rooms/room2-lab.webp",
+  "code": "1928",
+  "codeOrder": [
+    "microscopy",
+    "cultures",
+    "gram",
+    "fridge"
+  ],
+  "timeLimit": 600,
+  "codeHint": "The year a mould on a forgotten culture plate changed medicine forever.",
+  "codeStory": "1928. Alexander Fleming returns from holiday to a culture plate of staphylococci spoiled by a mould, and notices the colonies nearest it have dissolved.\n\nSkin infection stopped being something you described and started being something you could treat. Nearly every organism on these shelves has an answer now because of a plate somebody forgot to wash up.",
+  "puzzles": [
+    {
+      "id": "microscopy",
+      "kind": "quiz",
+      "title": "Under the Microscope",
+      "rewardDigit": "1",
+      "prompt": "What is the diagnosis?",
+      "questions": [
+        {
+          "stem": "After a summer training camp abroad, Dev has pale, finely scaly patches across his upper back that stand out more after sun. Scrapings in potassium hydroxide show short hyphae and clusters of round yeasts.",
+          "image": "micro-spaghetti-meatballs.webp",
+          "choices": [
+            "Pityriasis versicolor",
+            "Vitiligo",
+            "Pityriasis alba",
+            "Post-inflammatory hypopigmentation"
+          ],
+          "answerIdx": 0,
+          "explain": "Pityriasis versicolor, caused by Malassezia yeast. The 'spaghetti and meatballs' appearance of short hyphae and round yeasts is characteristic. Heat and sweat encourage it.",
+          "whyWrong": [
+            "",
+            "Vitiligo has no scale, and no organisms on scrapings.",
+            "Pityriasis alba is faint patches on children's faces with no yeasts.",
+            "Post-inflammatory change follows a previous rash and shows no organisms."
+          ]
+        },
+        {
+          "stem": "After a scrum, Dev has clustered painful blisters on a red base on his cheek. A smear from the base of a blister shows multinucleated giant cells.",
+          "image": "micro-tzanck.webp",
+          "choices": [
+            "Impetigo",
+            "Herpes simplex (herpes gladiatorum)",
+            "Hand, foot and mouth disease",
+            "Contact dermatitis"
+          ],
+          "answerIdx": 1,
+          "explain": "Herpes gladiatorum: herpes simplex spread by skin-to-skin contact in contact sports. A Tzanck smear shows giant cells but cannot separate herpes simplex from zoster; a PCR from a viral swab is the test of choice. He should stay out of contact play until the lesions have healed.",
+          "whyWrong": [
+            "Impetigo forms golden crusts; it doesn't produce giant cells.",
+            "",
+            "Hand, foot and mouth affects the hands, feet and mouth in children.",
+            "Contact dermatitis doesn't produce multinucleated giant cells."
+          ]
+        },
+        {
+          "stem": "Dev and two of his housemates have intense itch, worst at night, with burrows in the finger webs and wrists. Dermoscopy of a burrow shows a small dark triangle at its leading end.",
+          "image": "micro-scabies-burrow.webp",
+          "choices": [
+            "Atopic eczema",
+            "Dermatitis herpetiformis",
+            "Scabies",
+            "Papular urticaria"
+          ],
+          "answerIdx": 2,
+          "explain": "Scabies: the dark triangle is the mite (the 'delta-wing' sign). Dev and everyone he lives with must be treated on the same day, with permethrin repeated after one week, or it simply passes back.",
+          "whyWrong": [
+            "Eczema doesn't make burrows or spread through a household.",
+            "Dermatitis herpetiformis favours the elbows, knees and buttocks, with no burrows.",
+            "",
+            "Papular urticaria is insect-bite papules without burrows."
+          ]
+        },
+        {
+          "stem": "An annular scaly plaque on Dev's shoulder has a raised advancing edge and central clearing. Scrapings from the edge in potassium hydroxide show branching septate hyphae.",
+          "image": "micro-hyphae.webp",
+          "choices": [
+            "Nummular eczema",
+            "Granuloma annulare",
+            "Erythema migrans",
+            "Tinea corporis (tinea gladiatorum)"
+          ],
+          "answerIdx": 3,
+          "explain": "Tinea corporis, known as tinea gladiatorum when it spreads through wrestling and rugby contact. Always scrape the active edge, where the fungus is.",
+          "whyWrong": [
+            "Nummular eczema doesn't show hyphae.",
+            "Granuloma annulare is smooth with no scale and no organisms.",
+            "Erythema migrans follows a tick bite and doesn't show hyphae.",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultures",
+      "kind": "match",
+      "title": "Culture Plates",
+      "rewardDigit": "9",
+      "intro": "Dev's season, plate by plate. The labels have fallen off: pair each organism with what it did to him.",
+      "leftHeading": "Organism",
+      "rightHeading": "Dev's problem",
+      "pairs": [
+        {
+          "left": "Staphylococcus aureus",
+          "right": "Golden crusts on his chin after a scrum (impetigo)",
+          "explain": "Impetigo spreads easily in contact sports. For localised impetigo NICE suggests hydrogen peroxide 1% cream first."
+        },
+        {
+          "left": "Streptococcus pyogenes",
+          "right": "A sharply edged, raised red shin after a stud graze (erysipelas)",
+          "explain": "Erysipelas is superficial cellulitis with a sharp, raised edge, classically streptococcal."
+        },
+        {
+          "left": "Corynebacterium minutissimum",
+          "right": "Brown patches in his groin (erythrasma)",
+          "explain": "Erythrasma glows coral-red under a Wood's lamp."
+        },
+        {
+          "left": "Pseudomonas aeruginosa",
+          "right": "Itchy pustules after the team hot tub (folliculitis)",
+          "explain": "Hot tub folliculitis comes from a poorly chlorinated tub and usually settles on its own."
+        },
+        {
+          "left": "Candida albicans",
+          "right": "Groin redness with satellite pustules (intertrigo)",
+          "explain": "Satellite pustules beyond the main patch point to Candida rather than tinea."
+        }
+      ]
+    },
+    {
+      "id": "gram",
+      "kind": "quiz",
+      "title": "The Gram Stain Bench",
+      "rewardDigit": "2",
+      "prompt": "What does this tell you?",
+      "questions": [
+        {
+          "stem": "A swab from the crusts on Dev's chin is Gram stained. The slide shows purple-blue cocci in grape-like clusters.",
+          "image": "gram-cocci-clusters.webp",
+          "choices": [
+            "Staphylococcus species",
+            "Streptococcus species",
+            "Neisseria species",
+            "Pseudomonas species"
+          ],
+          "answerIdx": 0,
+          "explain": "Gram-positive cocci in clusters are staphylococci. Streptococci form chains.",
+          "whyWrong": [
+            "",
+            "Streptococci are Gram-positive cocci in chains, not clusters.",
+            "Neisseria are Gram-negative (pink) diplococci.",
+            "Pseudomonas are Gram-negative (pink) rods."
+          ]
+        },
+        {
+          "stem": "A pustule from Dev's hot tub rash is swabbed and stained. The slide shows pink-red rods.",
+          "image": "gram-rods.webp",
+          "choices": [
+            "Staphylococcus aureus",
+            "A Gram-negative bacillus such as Pseudomonas",
+            "Streptococcus pyogenes",
+            "A dermatophyte"
+          ],
+          "answerIdx": 1,
+          "explain": "Pink rods are Gram-negative bacilli. With a hot tub history, that is Pseudomonas aeruginosa, the cause of hot tub folliculitis.",
+          "whyWrong": [
+            "Staphylococci are purple cocci, not pink rods.",
+            "",
+            "Streptococci are purple cocci in chains.",
+            "Fungi aren't seen as pink rods on a Gram stain."
+          ]
+        },
+        {
+          "stem": "The patches in Dev's groin are examined under a Wood's lamp in a darkened room. The affected skin glows this colour.",
+          "swatch": "#ff5f6d",
+          "swatchLabel": "Wood's lamp",
+          "choices": [
+            "Tinea cruris",
+            "Erythrasma",
+            "Inverse psoriasis",
+            "Candidal intertrigo"
+          ],
+          "answerIdx": 1,
+          "explain": "Erythrasma. Corynebacterium minutissimum makes a porphyrin that fluoresces coral-red, a bedside test that separates it from tinea cruris.",
+          "whyWrong": [
+            "Tinea doesn't fluoresce. That is what makes this test useful.",
+            "",
+            "Psoriasis doesn't fluoresce; this colour comes from an organism.",
+            "Candida doesn't fluoresce coral-red. Which organism makes a porphyrin?"
+          ]
+        },
+        {
+          "stem": "Under the same Wood's lamp, the ring on Dev's shoulder shows no fluorescence at all.",
+          "choices": [
+            "Tinea is excluded",
+            "It must be eczema",
+            "Tinea is still possible: most dermatophytes don't fluoresce",
+            "The lamp is faulty"
+          ],
+          "answerIdx": 2,
+          "explain": "Most dermatophytes, including the Trichophyton species that cause most tinea today, do not fluoresce. Microscopy and culture of scrapings, not the lamp, confirm the diagnosis.",
+          "whyWrong": [
+            "A negative Wood's lamp does not exclude tinea.",
+            "Absence of fluorescence doesn't point to eczema.",
+            "",
+            "The lamp is working: it lit up his groin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fridge",
+      "kind": "sort",
+      "title": "The Specimen Fridge",
+      "rewardDigit": "8",
+      "intro": "Every specimen from Dev's season. Shelve each one by the kind of organism behind it.",
+      "categories": [
+        "Bacterial",
+        "Fungal",
+        "Viral",
+        "Parasitic"
+      ],
+      "items": [
+        {
+          "label": "Golden-crusted erosions on his chin",
+          "category": "Bacterial",
+          "explain": "Impetigo: Staphylococcus aureus or Streptococcus pyogenes."
+        },
+        {
+          "label": "Pearly, dimpled papules on his inner thigh",
+          "category": "Viral",
+          "explain": "Molluscum contagiosum, a poxvirus."
+        },
+        {
+          "label": "Scaling and soggy skin between his fourth and fifth toes",
+          "category": "Fungal",
+          "explain": "Tinea pedis (athlete's foot)."
+        },
+        {
+          "label": "Burrows in the finger webs of everyone in his house",
+          "category": "Parasitic",
+          "explain": "Scabies: Sarcoptes scabiei mite."
+        },
+        {
+          "label": "A painful band of blisters on one side of his chest, stopping at the midline",
+          "category": "Viral",
+          "explain": "Shingles: reactivated varicella zoster virus."
+        },
+        {
+          "label": "Hot, spreading redness of his shin after a stud wound, with fever",
+          "category": "Bacterial",
+          "explain": "Cellulitis, usually streptococcal or staphylococcal."
+        },
+        {
+          "label": "A thickened, yellow, crumbling big toenail",
+          "category": "Fungal",
+          "explain": "Onychomycosis, usually a dermatophyte."
+        },
+        {
+          "label": "Nits stuck to his hair after coaching the junior team",
+          "category": "Parasitic",
+          "explain": "Head lice: Pediculus humanus capitis."
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "fridge",
+      "x": 630,
+      "y": 74,
+      "w": 178,
+      "h": 249,
+      "texture": "fridge-closed-room2.webp",
+      "unlockedTexture": "fridge-open-room2.webp",
+      "depth": 6
+    },
+    {
+      "id": "gloves",
+      "x": 639,
+      "y": 399,
+      "w": 71,
+      "h": 53,
+      "texture": "glovebox-room2.webp",
+      "takenTexture": "glovebox-empty-room2.webp",
+      "hideWhenTaken": "gloves",
+      "depth": 7
+    }
+  ],
   "hotspots": [
     {
-      "id": "slides",
-      "label": "PAS Slides",
-      "x": 260, "y": 180, "w": 180, "h": 120,
+      "id": "microscope",
+      "label": "Microscope",
+      "x": 345,
+      "y": 150,
+      "w": 92,
+      "h": 108,
       "action": {
-        "type": "dialog",
-        "text": "PAS-positive hyphae branching at 45°. Pattern index looks like '2-1-3-4'…"
+        "type": "puzzle",
+        "puzzle": "microscopy"
       }
     },
     {
-      "id": "derm_scope",
-      "label": "Dermatoscope",
-      "x": 520, "y": 180, "w": 160, "h": 120,
+      "id": "culture_plates",
+      "label": "Culture plates",
+      "x": 522,
+      "y": 369,
+      "w": 62,
+      "h": 52,
       "action": {
-        "type": "dialog",
-        "text": "Pigment network + dotted vessels. Combine with slides to derive the code."
+        "type": "puzzle",
+        "puzzle": "cultures"
+      }
+    },
+    {
+      "id": "gram_chart",
+      "label": "Gram stain chart",
+      "view": true,
+      "card": {
+        "title": "Gram stain",
+        "subtitle": "Four reagents, two results",
+        "rows": [
+          {
+            "mark": "1",
+            "color": "#6a3d8f",
+            "label": "Crystal violet",
+            "detail": "Primary stain: every cell turns purple"
+          },
+          {
+            "mark": "2",
+            "color": "#8a6a3a",
+            "label": "Gram's iodine",
+            "detail": "Locks the dye into the cell"
+          },
+          {
+            "mark": "3",
+            "color": "#8c8c8c",
+            "label": "Decolouriser",
+            "detail": "Alcohol or acetone washes the dye out of thin walls"
+          },
+          {
+            "mark": "4",
+            "color": "#c9506a",
+            "label": "Safranin",
+            "detail": "Counterstain: washed-out cells take up pink"
+          },
+          {
+            "mark": "+",
+            "color": "#5a3d8a",
+            "label": "Gram-positive",
+            "detail": "Thick wall keeps the violet: stays purple"
+          },
+          {
+            "mark": "−",
+            "color": "#d06a80",
+            "label": "Gram-negative",
+            "detail": "Thin wall loses it: turns pink"
+          }
+        ]
+      },
+      "x": 183,
+      "y": 90,
+      "w": 132,
+      "h": 118,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "gram"
+      }
+    },
+    {
+      "id": "gloves",
+      "label": "Box of nitrile gloves",
+      "x": 640,
+      "y": 400,
+      "w": 70,
+      "h": 52,
+      "action": {
+        "type": "pickup",
+        "item": "gloves",
+        "text": "You pull on a pair of nitrile gloves."
       }
     },
     {
       "id": "fridge",
-      "label": "Locked Fridge",
-      "x": 680, "y": 120, "w": 120, "h": 220,
-      "action": { "type": "keypad", "code": "2134", "to": "room3" }
+      "label": "Specimen fridge",
+      "x": 624,
+      "y": 68,
+      "w": 151,
+      "h": 253,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "fridge",
+        "requiresItem": "gloves",
+        "lockedText": "Biohazard specimens. Not bare-handed. Find gloves first.",
+        "unlockedText": "Gloves on. The fridge opens. Tap again to sort the specimens."
+      }
+    },
+    {
+      "id": "whiteboard",
+      "label": "Case files board",
+      "view": true,
+      "card": {
+        "title": "Case files",
+        "text": "CASE FILES: STATUS: VANISHED.\n\nUnderneath, in smaller writing: \"Specimens remain. Answers don't.\" Someone has added a note in the corner. \"the door wants a year, not a word\"."
+      },
+      "x": 798,
+      "y": 4,
+      "w": 200,
+      "h": 140,
+      "action": {
+        "type": "dialog",
+        "text": "CASE FILES: STATUS: VANISHED.\n\nUnderneath, in smaller writing: \"Specimens remain. Answers don't.\" Someone has added a note in the corner. \"the door wants a year, not a word\".",
+        "item": "hint"
+      }
+    },
+    {
+      "id": "keypad",
+      "label": "Door keypad",
+      "x": 1116,
+      "y": 166,
+      "w": 60,
+      "h": 99,
+      "action": {
+        "type": "keypad"
+      }
     }
-  ]
+  ],
+  "story": {
+    "episode": "ROOM 04",
+    "title": "MICROBE MAYHEM",
+    "setting": "The microbiology laboratory. Friday, the end of the rugby season.",
+    "role": "You are the Consultant Microbiologist.",
+    "patient": "Dev S., 19",
+    "paragraphs": [
+      "Dev plays prop for his university's first team. This season his skin has taken as many hits as he has.",
+      "Blisters after a scrum. A ring on his shoulder. Itchy spots after a weekend in the team hot tub. And now his whole house is scratching.",
+      "The club doctor has sent every swab and scraping to your lab.",
+      "What grows on your plates decides how Dev is treated, and whether his team and housemates need treating too."
+    ]
+  }
 }

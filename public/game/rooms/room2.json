@@ -440,5 +440,34 @@
       "The club doctor has sent every swab and scraping to your lab.",
       "What grows on your plates decides how Dev is treated, and whether his team and housemates need treating too."
     ]
+  },
+  "nextRoom": "room5",
+  "history": {
+    "headline": "A mould on a forgotten plate: penicillin",
+    "who": {
+      "name": "Alexander Fleming",
+      "pics": [
+        {
+          "src": "history/room2/960px-Sir_Alexander_Fleming._Wellcome_L0000655.jpg",
+          "credit": "Wellcome Collection",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Alexander_Fleming._Wellcome_L0000655.jpg",
+          "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sir_Alexander_Fleming._Wellcome_L0000655.jpg/960px-Sir_Alexander_Fleming._Wellcome_L0000655.jpg"
+        }
+      ]
+    },
+    "what": {
+      "name": "Penicillin, from a mould on a culture plate",
+      "pics": [
+        {
+          "src": "history/room2/960px-Alexander_Fleming_at_his_desk_in_a-old_in_petrie_dishes_around_him.jpg",
+          "caption": "Fleming at his desk with penicillin mould growing in culture dishes.",
+          "credit": "Navy Medicine",
+          "licence": "No known copyright restrictions",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg",
+          "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg/960px-Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg"
+        }
+      ]
+    }
   }
 }

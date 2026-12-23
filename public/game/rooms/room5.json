@@ -1,0 +1,383 @@
+{
+  "id": "room5",
+  "title": "Patch Test Parlour",
+  "background": "/rooms/room5-patchtest.webp",
+  "code": "1895",
+  "codeOrder": [
+    "patient",
+    "week",
+    "reading",
+    "bag"
+  ],
+  "timeLimit": 600,
+  "codeHint": "The year a dermatologist first taped a suspect substance to a patient's skin to prove an allergy.",
+  "codeStory": "1895. At a congress of German dermatologists in Graz, a young professor from Breslau, Josef Jadassohn, describes taping a suspect substance, mercury, to the skin of a patient with eczema, and watching the eczema come back under it.\n\nIt is the first patch test. Bruno Bloch later worked out how to grade the reactions, and the test on Sofia's back is still recognisably theirs.\n\nSee it, understand it, treat it. And now, prove what caused it.",
+  "story": {
+    "episode": "ROOM 05",
+    "title": "PATCH TEST PARLOUR",
+    "setting": "The contact dermatitis clinic. Monday morning.",
+    "role": "You are the Consultant Dermatologist.",
+    "patient": "Sofia M., 38",
+    "paragraphs": [
+      "For four months, Sofia's eyelids have itched, swollen and peeled.",
+      "She has changed her mascara twice. She has bought cream after cream. Nothing works for more than a few days.",
+      "Her GP has sent her to the one clinic that can find out why.",
+      "This week you will tape the suspects to her back, read what her skin says, and decide which answers matter.",
+      "The cause is in her make-up bag. But it was never on her eyelids."
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "patient",
+      "kind": "quiz",
+      "title": "Sofia's Eyelids",
+      "rewardDigit": "1",
+      "questions": [
+        {
+          "stem": "Sofia's eyelids have itched and scaled for four months. She has never had eczema, hay fever or asthma. What is the most likely cause?",
+          "choices": [
+            "Atopic eczema",
+            "Allergic contact dermatitis",
+            "Seborrhoeic dermatitis",
+            "Rosacea"
+          ],
+          "answerIdx": 1,
+          "explain": "Allergic contact dermatitis is the most commonly reported cause of eyelid dermatitis. Eyelid skin is thin, so it reacts to allergens that thicker skin tolerates, including allergens carried there on the fingers.",
+          "whyWrong": [
+            "Atopic eczema usually begins in childhood, with a personal or family history of atopy. Sofia has neither.",
+            "",
+            "Seborrhoeic dermatitis gives greasy scale in the eyebrows, the folds beside the nose and the scalp, not eczema confined to the eyelids.",
+            "Rosacea is central facial redness with flushing and papules. It doesn't make the eyelids scaly."
+          ]
+        },
+        {
+          "stem": "Sofia can't link the flares to anything. They come a day or two after something she has done, never straight away. Which kind of reaction explains the delay?",
+          "choices": [
+            "Type I: IgE-mediated, immediate",
+            "Type II: antibodies against cells",
+            "Type III: immune complexes",
+            "Type IV: T-cell-mediated, delayed"
+          ],
+          "answerIdx": 3,
+          "explain": "Allergic contact dermatitis is a type IV, delayed hypersensitivity reaction. It peaks 24 to 48 hours after contact, which is exactly why patients rarely connect the rash with its cause.",
+          "whyWrong": [
+            "Type I reactions come within minutes: hives, swelling, wheeze. Think latex or peanut, not a rash two days later.",
+            "Type II reactions are antibodies attacking cells, as in some blistering diseases. Not contact allergy.",
+            "Type III reactions are immune complexes, as in some vasculitis. Not contact allergy.",
+            ""
+          ]
+        },
+        {
+          "stem": "Her fingernails and the skin of her hands look completely normal, yet you suspect the nail varnish she started using six months ago. How can that be?",
+          "choices": [
+            "Nail varnish only ever causes a rash around the nails",
+            "Allergen on her nails is carried to her eyelids and neck when she touches them, and that thin skin reacts first",
+            "The fumes from the varnish irritate her eyes",
+            "It can't be: nail varnish never causes eyelid dermatitis"
+          ],
+          "answerIdx": 1,
+          "explain": "This is ectopic contact dermatitis. Allergens on the hands or nails are carried to the eyelids, face and sides of the neck, where the thinner skin reacts. The nail plate itself doesn't. Eyelids plus neck, with a nail product in the history, is a classic pattern.",
+          "whyWrong": [
+            "The rash appears where the allergen lands on thin skin, not only around the nail.",
+            "",
+            "Fumes would irritate the eyes themselves; this is an allergic rash on the skin, and it comes a day or two after contact.",
+            "Nail varnish resin is one of the classic causes of eyelid allergic contact dermatitis."
+          ]
+        },
+        {
+          "stem": "Which test will show what Sofia is allergic to?",
+          "choices": [
+            "Skin prick testing",
+            "A specific IgE blood test",
+            "Patch testing",
+            "Stopping all her products and waiting"
+          ],
+          "answerIdx": 2,
+          "explain": "Patch testing is the gold standard for allergic contact dermatitis. Prick tests and IgE blood tests look for immediate, type I allergy, which is a different mechanism.",
+          "whyWrong": [
+            "Skin prick tests look for immediate (type I) allergy, such as latex or food allergy, not delayed contact allergy.",
+            "Specific IgE is also a test of immediate (type I) allergy.",
+            "",
+            "Stopping everything at random rarely pins down the cause, and it costs her months."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "kind": "sequence",
+      "title": "Patch Test Week",
+      "rewardDigit": "8",
+      "intro": "Sofia's patch test week has been rubbed off the calendar. Put it back in order.",
+      "steps": [
+        "In the days before: no strong steroid cream on her back, and keep her back out of the sun",
+        "Monday (day 0): allergens are taped to her upper back in small chambers",
+        "Wednesday (day 2): the patches come off and the first reading is taken",
+        "Friday (day 4): the second reading, which catches reactions that peak later",
+        "Decide which positives are relevant to her history, and give written avoidance advice"
+      ],
+      "explain": "Readings on day 2 and day 4 are standard, with a day 7 reading for some allergens that react late, such as metals. Her back must stay dry all week. She can keep taking antihistamines, which don't stop a delayed reaction; steroid tablets and drugs that suppress the immune system can, so tell the clinic about those."
+    },
+    {
+      "id": "reading",
+      "kind": "match",
+      "title": "Reading the Back",
+      "rewardDigit": "9",
+      "intro": "Day 4. Sofia's back is on the lightbox. Match each reading to what you see under the chamber.",
+      "leftHeading": "Reading",
+      "rightHeading": "What you see",
+      "pairs": [
+        {
+          "left": "?+  Doubtful",
+          "right": "Faint redness only",
+          "explain": "Faint redness alone doesn't count as an allergy. It may be re-read or retested."
+        },
+        {
+          "left": "+  Weak positive",
+          "right": "Redness with firmness under the skin, maybe a few papules",
+          "explain": "Firmness (infiltration) is what turns redness into a positive."
+        },
+        {
+          "left": "++  Strong positive",
+          "right": "Redness, firmness, papules and small blisters",
+          "explain": "Sofia's chamber for tosylamide formaldehyde resin looks like this."
+        },
+        {
+          "left": "+++  Extreme positive",
+          "right": "Intense redness and firmness, with blisters running together",
+          "explain": "The most florid allergic reaction, often spreading past the chamber's edge."
+        },
+        {
+          "left": "IR  Irritant",
+          "right": "A glazed, wrinkled 'soap effect', or a burn-like patch with sharp edges",
+          "explain": "An irritant reaction isn't an allergy. It stays sharp-edged and often fades by the next reading."
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "kind": "bottles",
+      "title": "Sofia's Make-up Bag",
+      "rewardDigit": "5",
+      "heading": "The make-up bag",
+      "question": "Day 4: tosylamide formaldehyde resin is ++, and fits her story. Nickel is +, and fits only the earrings she gave up years ago. What does Sofia need to stop using?",
+      "choices": [
+        "Nail varnish\nwith tosylamide resin",
+        "Mascara",
+        "Make-up\nremover wipes",
+        "Moisturiser"
+      ],
+      "correctIdx": 0,
+      "explain": "Tosylamide formaldehyde resin is the classic nail varnish allergen, and it reaches her eyelids on her fingertips. She can switch to a varnish without it and check the ingredients of anything new. Her nickel allergy is real but of past relevance: worth knowing, and worth avoiding nickel jewellery, but it isn't why her eyelids flare. Deciding which positives matter is the consultant's job, not the lab's."
+    }
+  ],
+  "objects": [
+    {
+      "id": "keycard",
+      "x": 214,
+      "y": 350,
+      "w": 96,
+      "h": 96,
+      "texture": "keycard-room5.webp",
+      "hideWhenTaken": "keycard",
+      "depth": 7
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "patient_chart",
+      "label": "Patient chart",
+      "x": 512,
+      "y": 412,
+      "w": 113,
+      "h": 62,
+      "action": {
+        "type": "patient",
+        "puzzle": "patient",
+        "patient": {
+          "name": "Sofia M.",
+          "age": 38,
+          "gender": "Female",
+          "symptoms": [
+            "Itchy, dry, scaly upper and lower eyelids",
+            "Puffy eyelids, on and off",
+            "Itchy patches on the sides of her neck",
+            "Hands and fingernails look normal"
+          ],
+          "onset": "Gradual",
+          "duration": "4 months",
+          "vitals": {
+            "temp": "36.7°C",
+            "hr": "72",
+            "bp": "116/72",
+            "rr": "14",
+            "spo2": "99%"
+          },
+          "notes": "No childhood eczema, hay fever or asthma. Started painting her own nails every week about six months ago. Wears eye make-up most days and takes it off with wipes. Has changed her mascara twice with no change. Hydrocortisone 1% from the pharmacy helps for a few days, then it comes back.",
+          "photo": "lesions/eyelid-dermatitis.webp"
+        }
+      }
+    },
+    {
+      "id": "calendar",
+      "label": "Clinic calendar",
+      "view": true,
+      "card": {
+        "title": "Patch test week",
+        "subtitle": "Sofia M.",
+        "rows": [
+          {
+            "mark": "M",
+            "color": "#7f9f6c",
+            "label": ""
+          },
+          {
+            "mark": "T",
+            "color": "#8fa88a",
+            "label": ""
+          },
+          {
+            "mark": "W",
+            "color": "#5f8c7a",
+            "label": ""
+          },
+          {
+            "mark": "T",
+            "color": "#6f8f9a",
+            "label": ""
+          },
+          {
+            "mark": "F",
+            "color": "#4f6f95",
+            "label": ""
+          }
+        ],
+        "note": "Someone has rubbed the appointments off the calendar."
+      },
+      "x": 423,
+      "y": 78,
+      "w": 172,
+      "h": 162,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "week"
+      }
+    },
+    {
+      "id": "lightbox",
+      "label": "Lightbox: Sofia's back",
+      "x": 65,
+      "y": 60,
+      "w": 325,
+      "h": 212,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "reading"
+      }
+    },
+    {
+      "id": "keycard",
+      "label": "Locker key card",
+      "x": 222,
+      "y": 372,
+      "w": 84,
+      "h": 72,
+      "action": {
+        "type": "pickup",
+        "item": "keycard",
+        "text": "A key card for the patient lockers, left on the allergen trolley."
+      }
+    },
+    {
+      "id": "locker",
+      "label": "Patient locker",
+      "x": 903,
+      "y": 142,
+      "w": 120,
+      "h": 363,
+      "action": {
+        "type": "puzzle",
+        "puzzle": "bag",
+        "requiresItem": "keycard",
+        "lockedText": "Sofia's belongings are in the patient locker. It needs a key card.",
+        "unlockedText": "The locker clicks open: tap again to look in her make-up bag."
+      }
+    },
+    {
+      "id": "trolley",
+      "label": "Allergen trolley",
+      "x": 190,
+      "y": 452,
+      "w": 205,
+      "h": 172,
+      "action": {
+        "type": "dialog",
+        "text": "Trays of syringes, each holding a single allergen in petroleum jelly: nickel, fragrance, preservatives, rubber chemicals, resins. The baseline series, plus an extra cosmetics series for patients like Sofia.\n\nA label on the drawer: 'Allergens live in the fridge between clinics.'"
+      }
+    },
+    {
+      "id": "portrait",
+      "label": "Old photograph",
+      "x": 628,
+      "y": 80,
+      "w": 139,
+      "h": 165,
+      "action": {
+        "type": "dialog",
+        "item": "hint",
+        "text": "A faded photograph of a bearded professor. The caption reads 'J. Jadassohn, Breslau'.\n\nPencilled underneath: \"the door wants the year he first taped a suspect to someone's skin\"."
+      }
+    },
+    {
+      "id": "keypad",
+      "label": "Door keypad",
+      "x": 1036,
+      "y": 272,
+      "w": 42,
+      "h": 73,
+      "action": {
+        "type": "keypad"
+      }
+    },
+    {
+      "id": "fridge",
+      "label": "Allergen fridge",
+      "x": 723,
+      "y": 272,
+      "w": 175,
+      "h": 233,
+      "action": {
+        "type": "dialog",
+        "text": "The allergen fridge. Patch test allergens are kept cold so they stay stable, and each syringe is labelled with its allergen and strength. Nothing in here will open the door."
+      }
+    }
+  ],
+  "history": {
+    "headline": "The first patch test",
+    "who": {
+      "name": "Josef Jadassohn",
+      "pics": [
+        {
+          "src": "history/room5/Jadassohn.JPG",
+          "credit": "Unknown photographer",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jadassohn.JPG",
+          "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jadassohn.JPG"
+        }
+      ]
+    },
+    "what": {
+      "name": "The patch test",
+      "pics": [
+        {
+          "src": "history/room5/960px-Skin_patch_allergy_test_01.jpg",
+          "caption": "A modern patch test, still recognisably Jadassohn's.",
+          "credit": "Smirkybec",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skin_patch_allergy_test_01.jpg",
+          "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Skin_patch_allergy_test_01.jpg/960px-Skin_patch_allergy_test_01.jpg"
+        }
+      ]
+    }
+  }
+}

@@ -393,5 +393,26 @@
       "You can start treatments a GP would not, and decide when creams are no longer enough.",
       "Her mum has brought every tube from the bathroom cabinet."
     ]
+  },
+  "history": {
+    "headline": "Compound F: the first steroid cream",
+    "who": {
+      "name": "Marion Sulzberger and Victor Witten",
+      "pics": [],
+      "note": "No portrait of them is free to use."
+    },
+    "what": {
+      "name": "Hydrocortisone (compound F)",
+      "pics": [
+        {
+          "src": "history/room3/960px-Cortisol-3D-balls-2.png",
+          "caption": "A model of hydrocortisone, the body's own hormone cortisol.",
+          "credit": "Jynto",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortisol-3D-balls-2.png",
+          "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cortisol-3D-balls-2.png/960px-Cortisol-3D-balls-2.png"
+        }
+      ]
+    }
   }
 }

@@ -12,10 +12,10 @@ Record where each one came from below.
 
 | File | Source | Licence |
 |------|--------|---------|
-| click | Kenney UI Audio, click1 | CC0 |
+
 | pickup | Kenney RPG Audio, handleSmallLeather | CC0 |
 | unlock | Kenney RPG Audio, metalLatch | CC0 |
 | locked | Kenney RPG Audio, metalClick | CC0 |
 | door | Kenney RPG Audio, doorOpen_1 | CC0 |
-| right, wrong, digit, keypad, tick, timeup | Made for this game with ffmpeg sine tones | Ours |
-| hold (background) | Not chosen yet | |
+| click, right, wrong, digit, keypad, tick, timeup | Chiptune effects made for this game in G major (derm-escape-web/art-source/music/sfx.py) | Ours |
+| hold (background) | "Please Hold, Doctor", original chiptune made for this game (derm-escape-web/art-source/music/chip2.py) | Ours |

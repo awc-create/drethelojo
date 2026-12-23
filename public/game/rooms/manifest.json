@@ -72,10 +72,11 @@
       "section": "expansion",
       "n": 5,
       "title": "Patch Test Parlour",
-      "topic": "Allergic & contact dermatitis",
+      "topic": "Contact allergy · patch testing",
       "minutes": 10,
       "puzzles": 4,
-      "status": "planned"
+      "status": "ready",
+      "year": "1895"
     },
     {
       "id": "room6",

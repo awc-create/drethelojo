@@ -38,7 +38,8 @@
             "Seborrhoeic dermatitis is greasy and scaly, but not comedonal or pustular.",
             "",
             "Folliculitis is uniform pustules around hairs, with no comedones."
-          ]
+          ],
+          "photo": "dn-acne-l"
         },
         {
           "stem": "Photo 2: sharply edged red plaques with thick silvery scale over the elbows and knees. Lifting the scale leaves pinpoint bleeding. The nails are finely pitted. Jordan rolls up his sleeves: it looks the same.",
@@ -56,7 +57,8 @@
             "Discoid eczema is coin-shaped and often weepy or crusted, without thick silvery scale.",
             "Tinea has an active scaly edge with central clearing, usually one or a few rings.",
             "Atopic eczema favours the flexures, not the extensor elbows and knees."
-          ]
+          ],
+          "photo": "dn-psoriasis-l"
         },
         {
           "stem": "Photo 3: ill-defined pink patches with greasy, yellowish scale in the nasolabial folds, the eyebrows and along the hairline. Jordan asks whether this is the same thing, on the face.",
@@ -74,7 +76,8 @@
             "Rosacea is redness, flushing and papules on the convexities, not scale in the folds.",
             "Contact dermatitis follows where something touched the skin, not the sebaceous areas.",
             ""
-          ]
+          ],
+          "photo": "dn-sebderm-l"
         },
         {
           "stem": "Photo 4: a sharply bordered itchy rash of tiny blisters, exactly beneath a new watch strap, appearing two days after it was first worn. Jordan wonders if his new washing powder caused his plaques.",
@@ -92,50 +95,51 @@
             "",
             "Cellulitis is hot, tender, spreading redness, not a sharply outlined itchy patch.",
             "Atopic eczema follows the flexures, not the outline of a watch strap."
-          ]
+          ],
+          "photo": "dn-acd-l"
         },
         {
-          "stem": "Photo 5, found when he searched 'rash after fever': a baby who had three days of high fever. As the fever broke, a blanching pink rash appeared on the trunk. The baby is alert and feeding.",
-          "image": "roseola-timeline.webp",
+          "stem": "Photo 5: one big toenail is thick, yellow and crumbling at the free edge, with scaly skin between the toes. The fingernails are normal. Jordan asks if this is what his nails are doing.",
           "choices": [
-            "Measles",
-            "Roseola infantum",
-            "Scarlet fever",
-            "Rubella"
+            "Nail psoriasis",
+            "Fungal nail infection",
+            "Lichen planus of the nail",
+            "A bruise under the nail"
           ],
           "answerIdx": 1,
-          "explain": "Roseola infantum (HHV-6). The giveaway is the timing: the rash arrives as the fever goes. Measles rash peaks with the fever in an unwell child. Nothing to do with Jordan, but a useful one to recognise.",
+          "explain": "Fungal nail infection: one thick, crumbling toenail with athlete's foot beside it. Jordan has fine pitting across several fingernails, which is psoriasis. The two can look alike, so send nail clippings to confirm a fungus before starting tablets.",
           "whyWrong": [
-            "In measles the rash comes with the fever, in a miserable child with cough and red eyes.",
+            "Nail psoriasis pits and lifts several nails, often fingernails, without athlete's foot beside it.",
             "",
-            "Scarlet fever brings a sandpaper rash with sore throat and fever together.",
-            "Rubella's rash comes with mild fever and swollen glands behind the ears."
-          ]
+            "Lichen planus thins the nail and can split it lengthways; it doesn't make it thick and crumbly.",
+            "A bruise is dark red to black and grows out with the nail; it doesn't crumble."
+          ],
+          "photo": "dn-onycho-l"
         },
         {
-          "stem": "Photo 6: one oval scaly patch on the trunk, followed ten days later by smaller oval patches across the back, their long axes following the skin lines.",
-          "image": "pityriasis-rosea-pattern.webp",
+          "stem": "Photo 6: two weeks after a sore throat, a 19-year-old has dozens of small, drop-shaped, scaly pink spots across his trunk. He is well.",
           "choices": [
             "Tinea corporis",
+            "Discoid eczema",
             "Guttate psoriasis",
-            "Pityriasis rosea",
-            "Nummular eczema"
+            "Lichen planus"
           ],
           "answerIdx": 2,
-          "explain": "Pityriasis rosea: a herald patch, then a 'Christmas tree' spread along the skin lines, settling by itself over 6 to 12 weeks. Worth knowing for Jordan: guttate psoriasis is the one that erupts as small drops after a strep throat.",
+          "explain": "Guttate psoriasis: small 'drops' that erupt after a streptococcal sore throat, usually in children and young adults. It often clears within months. It is the same disease family as Jordan's, with a different pattern.",
           "whyWrong": [
-            "Tinea has a raised scaly edge with central clearing and no herald-then-spread pattern.",
-            "Guttate psoriasis is many small drop-like papules, often after a strep throat, without a herald patch.",
+            "Tinea is one or a few rings with a scaly edge, not dozens of small drops at once.",
+            "Discoid eczema is a few larger coin-shaped, itchy, often weepy patches.",
             "",
-            "Nummular eczema is coin-shaped, itchy and often crusted, not along the skin lines."
-          ]
+            "Lichen planus is violet, flat-topped and very itchy, usually on the wrists."
+          ],
+          "photo": "dn-guttate-l"
         },
         {
           "stem": "Photo 7: itchy raised weals over the trunk and limbs. Each one fades completely within a few hours and leaves no mark, though new ones keep appearing. Jordan's plaques have stayed in the same places for months.",
           "image": "urticaria-timeline.webp",
           "choices": [
             "Urticaria",
-            "Erythema multiforme",
+            "Insect bites (papular urticaria)",
             "Allergic contact dermatitis",
             "Cellulitis"
           ],
@@ -143,10 +147,11 @@
           "explain": "Urticaria. Individual weals last less than 24 hours and leave normal skin behind. Jordan's plaques have not moved in six months, which is the opposite of urticaria.",
           "whyWrong": [
             "",
-            "Erythema multiforme lesions stay fixed for days and have a target pattern.",
+            "Bite papules last a week or more, are often grouped on exposed skin, and may have a central punctum.",
             "Contact dermatitis stays where the trigger touched and lasts days.",
             "Cellulitis is a single hot, tender, spreading area that doesn't fade within hours."
-          ]
+          ],
+          "photo": "dn-urticaria-l"
         },
         {
           "stem": "Photo 8: intensely itchy, flat-topped violet papules on the inner wrists, crossed by fine white lace-like lines. Like psoriasis, it can appear along a scratch.",
@@ -164,7 +169,8 @@
             "",
             "Atopic eczema is poorly defined and dry, without violet flat-topped papules or lacy lines.",
             "Scabies shows burrows in the finger webs, not violet papules with white lines."
-          ]
+          ],
+          "photo": "dn-lp-l"
         }
       ],
       "intro": "Jordan has printed eight photos he found online. Name what each one shows, and decide whether it is his rash."
@@ -191,6 +197,24 @@
             "Seborrhoeic dermatitis doesn't pit the nails or make thick plaques on the elbows.",
             "Atopic eczema favours the flexures and rarely pits the nails like this.",
             "Tinea can damage nails, but it thickens and discolours them rather than pitting them."
+          ],
+          "photo": "dn-nailpso-l"
+        },
+        {
+          "stem": "Jordan asks why his patches make so much scale. What is happening in the skin?",
+          "choices": [
+            "The skin is drying out because he doesn't drink enough",
+            "A fungus is feeding on the top layer",
+            "The deep layer of the skin is dissolving",
+            "Skin cells are made and pushed to the surface in days, not weeks, so they pile up as scale"
+          ],
+          "answerIdx": 3,
+          "explain": "In psoriasis the epidermis turns over in under a week, compared with about four weeks normally. The cells reach the surface before they mature, so they stick together as thick, silvery scale.",
+          "whyWrong": [
+            "Drinking more water doesn't change psoriasis; the scale comes from the skin cells themselves.",
+            "No fungus is involved; scrapings from a psoriasis plaque are negative.",
+            "The scale sits on the surface layer (the epidermis); the deeper layers aren't dissolving.",
+            ""
           ]
         },
         {
@@ -244,18 +268,35 @@
             "",
             "The joints and skin are treated separately; clearing the skin will not protect the joints."
           ]
+        },
+        {
+          "stem": "Three months later Jordan rings the surgery. Almost all of his skin has turned red, hot and scaly over two days, and he is shivering.",
+          "choices": [
+            "Send him to hospital today: this is erythroderma",
+            "Increase his cream to twice a day",
+            "Book him in next week",
+            "Prescribe an antihistamine by phone"
+          ],
+          "answerIdx": 0,
+          "explain": "Erythroderma is redness over about 90% of the skin or more. He can lose heat, fluid and protein fast, and is at risk of infection. It is an emergency and a recognised complication of psoriasis.",
+          "whyWrong": [
+            "",
+            "More cream won't stop heat and fluid loss across his whole skin; he needs to be seen today.",
+            "A week is too long: shivering with red skin all over can become dangerous within days.",
+            "This isn't itch or hives; an antihistamine treats neither the cause nor the risk."
+          ]
         }
       ]
     },
     {
       "id": "riddle",
       "kind": "quiz",
-      "title": "Jordan's Year",
+      "title": "Monday's Clinic",
       "rewardDigit": "6",
       "questions": [
         {
-          "title": "Visit 2: his daughter's itch",
-          "stem": "Jordan brings his 6-year-old daughter, Mia. Mia has had an itchy rash since infancy in the creases of her elbows and knees, where the skin is dry and thickened from rubbing. Both parents have hay fever. Jordan asks if Mia can use his psoriasis cream.",
+          "title": "Next patient: Mia, 6",
+          "stem": "Jordan's daughter, Mia, is booked in straight after him. She has had an itchy rash since infancy in the creases of her elbows and knees, where the skin is dry and thickened from rubbing. Both parents have hay fever. Jordan asks if Mia can use his psoriasis cream.",
           "image": "dist-atopic-eczema.webp",
           "choices": [
             "Allergic contact dermatitis",
@@ -270,30 +311,32 @@
             "",
             "Psoriasis favours the extensors with thick silvery scale. Mia's is in the creases.",
             "Scabies starts suddenly with burrows in the finger webs, not a lifelong flexural rash."
-          ]
+          ],
+          "photo": "dn-atopic-l"
         },
         {
-          "title": "Visit 3: the ring that got worse",
-          "stem": "Jordan found a new itchy ring on his waist and put his potent psoriasis cream on it for six weeks. It is now larger, the scale has gone, the raised edge has blurred and it itches more.",
+          "title": "Before he goes: Jordan's ring",
+          "stem": "On his way out, Jordan shows you an itchy ring on his waist. He has put hydrocortisone from the chemist on it for six weeks. It is now larger, the scale has gone, the raised edge has blurred and it itches more.",
           "image": "tinea-incognito.webp",
           "choices": [
             "A psoriasis flare needing a stronger steroid",
-            "Steroid-modified tinea (tinea incognito)",
+            "Tinea incognito",
             "Plaque psoriasis",
             "Discoid lupus erythematosus"
           ],
           "answerIdx": 1,
-          "explain": "Tinea incognito. A steroid damps the inflammation but feeds the fungus, so the ring spreads and loses its tell-tale edge. Take skin scrapings, stop the steroid and treat with an antifungal. The lesson for Jordan: his steroid is for psoriasis, not for any new rash.",
+          "explain": "Tinea incognito. A steroid damps the inflammation but feeds the fungus, so the ring spreads and loses its tell-tale edge. Take skin scrapings, stop the steroid and treat with an antifungal. The lesson for Jordan: the psoriasis cream you prescribe is for his plaques, not for any new rash.",
           "whyWrong": [
-            "A stronger steroid would make this worse. Ask why it spread under treatment.",
+            "A stronger steroid would make this worse. Ask why it spread under a steroid.",
             "",
-            "Psoriasis would usually improve with a potent steroid, not spread and lose its scale.",
+            "Psoriasis would usually settle with a steroid, not spread and lose its scale.",
             "Discoid lupus scars and favours the face and scalp in sun-exposed skin."
-          ]
+          ],
+          "photo": "dn-tineainc-l"
         },
         {
-          "title": "Visit 4: the face that flushes",
-          "stem": "Jordan worries his psoriasis has spread to his face. There is persistent redness across his cheeks and nose, with papules and pustules, and flushing after alcohol, hot drinks and sunshine. There are no comedones and no silvery scale.",
+          "title": "Next patient: Claire, 46",
+          "stem": "Claire thinks her teenage acne has come back. She has persistent redness across her cheeks and nose, with papules and pustules, and flushing after alcohol, hot drinks and sunshine. There are no blackheads or whiteheads.",
           "image": "rosacea-vs-acne.webp",
           "choices": [
             "Acne vulgaris",
@@ -302,17 +345,18 @@
             "Systemic lupus erythematosus"
           ],
           "answerIdx": 1,
-          "explain": "Rosacea: central facial redness, flushing triggers, papules and pustules without comedones. It is not psoriasis, and topical steroids make rosacea worse, so his psoriasis treatment must stay off his face.",
+          "explain": "Rosacea: central facial redness, flushing triggers, papules and pustules without comedones. Avoid topical steroids on the face, as they make rosacea worse.",
           "whyWrong": [
             "Acne needs comedones, and there are none.",
             "",
             "Seborrhoeic dermatitis is greasy scale in the folds, not flushing and pustules.",
             "Lupus spares the nasolabial folds and doesn't make pustules."
-          ]
+          ],
+          "photo": "dn-rosacea-l"
         },
         {
-          "title": "Visit 5: the colour that left",
-          "stem": "Jordan notices sharply edged patches of complete colour loss on the backs of his hands and around his mouth. The surface is normal, with no scale. Under a Wood's lamp the patches glow chalk-white.",
+          "title": "Next patient: Kwame, 28",
+          "stem": "Kwame has noticed sharply edged patches of complete colour loss on the backs of his hands and around his mouth. The surface is normal, with no scale. Under a Wood's lamp the patches glow chalk-white.",
           "image": "vitiligo-woods.webp",
           "choices": [
             "Vitiligo",
@@ -321,36 +365,56 @@
             "Post-inflammatory hypopigmentation"
           ],
           "answerIdx": 0,
-          "explain": "Vitiligo: complete pigment loss with a normal surface, accentuated under Wood's light. Autoimmune conditions tend to cluster, so it is worth asking about symptoms of thyroid disease.",
+          "explain": "Vitiligo: complete pigment loss with a normal surface, accentuated under Wood's light. It is often more visible, and more distressing, on darker skin, so ask how it affects him. Autoimmune conditions cluster, so ask about symptoms of thyroid disease.",
           "whyWrong": [
             "",
             "Pityriasis versicolor has fine scale and incomplete pigment loss.",
             "Pityriasis alba is faint, scaly and incomplete, usually in children's faces.",
             "Post-inflammatory change follows previous rash and is partial, not chalk-white."
-          ]
+          ],
+          "photo": "dn-vitiligo-l"
         },
         {
-          "title": "Visit 6: three rings",
-          "stem": "Two weeks after a cold sore, Jordan develops round lesions on the backs of both hands and forearms. Each has a dusky centre, a pale middle ring and a red rim. They have not changed for four days. His mouth and eyes are unaffected.",
-          "image": "target-lesion.webp",
+          "title": "Next patient: Priya, 22",
+          "stem": "Priya has crops of small, itchy, pus-filled spots on both legs. They came up two days after she shaved with an old razor. Each spot has a hair at its centre. She feels well.",
           "choices": [
+            "Acne vulgaris",
+            "Folliculitis",
             "Urticaria",
-            "Erythema multiforme",
-            "Erythema migrans",
-            "Granuloma annulare"
+            "Scabies"
           ],
           "answerIdx": 1,
-          "explain": "Erythema multiforme, most often triggered by herpes simplex. Lesions are fixed for days, unlike urticaria's hours. Without mucosal involvement it is usually self-limiting; widespread blistering or sore mouth and eyes would need urgent assessment.",
+          "explain": "Folliculitis: inflamed hair follicles, often from Staphylococcus aureus after shaving. Mild cases settle with a break from shaving, a clean razor and an antiseptic wash. A hair through the centre of each spot is the clue.",
           "whyWrong": [
-            "Urticarial weals fade within hours; these have been fixed for four days.",
+            "Acne needs comedones and favours the face, chest and back, not freshly shaved legs.",
             "",
-            "Erythema migrans is a single expanding ring after a tick bite.",
-            "Granuloma annulare rings are smooth and slow, without a dusky centre."
-          ]
+            "Weals of urticaria fade within hours and have no pus or hair at the centre.",
+            "Scabies itches worst at night, with burrows in the finger webs, not pustules around hairs."
+          ],
+          "photo": "dn-folliculitis-l"
         },
         {
-          "title": "Visit 7: two smooth patches",
-          "stem": "Jordan has two round, smooth bald patches on his scalp. The skin is normal: no scale, no redness, no scarring. At the edges are short broken hairs that narrow towards the scalp. He is sure his psoriasis caused it.",
+          "title": "Next patient: Owen, 52",
+          "stem": "Owen, a gardener, has dry, powdery scale across one palm only, sitting in the creases. The other hand is normal. Both of his feet are scaly between the toes.",
+          "choices": [
+            "Palmar psoriasis",
+            "Irritant hand dermatitis",
+            "Tinea of the hand (tinea manuum)",
+            "Pompholyx eczema"
+          ],
+          "answerIdx": 2,
+          "explain": "'One hand, two feet' points to a fungal infection carried from the feet. Psoriasis usually affects both palms, with sharp edges and thicker scale. Take scrapings, and treat the feet as well as the hand.",
+          "whyWrong": [
+            "Palmar psoriasis usually affects both palms, with sharp edges and thicker scale.",
+            "Irritant dermatitis from gardening would affect both hands, with no link to the feet.",
+            "",
+            "Pompholyx is itchy deep blisters on the palms and finger sides, usually on both hands."
+          ],
+          "photo": "dn-tineamanuum-l"
+        },
+        {
+          "title": "Last patient: Tom, 41",
+          "stem": "Tom has two round, smooth bald patches on his scalp. The skin is normal: no scale, no redness, no scarring. At the edges are short broken hairs that narrow towards the scalp. He is sure he caught ringworm from his son.",
           "image": "exclamation-hair.webp",
           "choices": [
             "Tinea capitis",
@@ -359,17 +423,18 @@
             "Discoid lupus erythematosus"
           ],
           "answerIdx": 1,
-          "explain": "Alopecia areata: smooth, non-scarring patches with exclamation-mark hairs at the edge. Scalp psoriasis causes thick scale on red skin, and the hair over it usually stays.",
+          "explain": "Alopecia areata: smooth, non-scarring patches with exclamation-mark hairs at the edge. Scalp ringworm is scaly and inflamed, and uncommon in adults. Many patches regrow by themselves within a year.",
           "whyWrong": [
-            "Tinea capitis is scaly and inflamed, usually in children.",
+            "Tinea capitis is scaly and inflamed, and mostly affects children.",
             "",
             "Trichotillomania leaves broken hairs of different lengths and no exclamation-mark hairs.",
             "Discoid lupus scars the scalp, leaving shiny skin with no follicles."
-          ]
+          ],
+          "photo": "dn-alopecia-l"
         }
       ],
       "prompt": "What is the diagnosis?",
-      "intro": "The noticeboard holds Jordan's notes from the year that followed. Each visit brought something new."
+      "intro": "The noticeboard holds the rest of Monday's list. Jordan is one patient, and the clinic carries on."
     },
     {
       "id": "cabinet",
@@ -453,7 +518,8 @@
             "rr": "14",
             "spo2": "99%"
           },
-          "notes": "Family history of psoriasis in his mother and maternal uncle. No systemic upset. Has tried an over-the-counter emollient with partial relief. His fingers have felt stiff and sore for about an hour each morning for the past few months, and one finger has recently swollen."
+          "notes": "No systemic upset. Has tried an over-the-counter emollient with partial relief. His fingers have felt stiff and sore for about an hour each morning for the past few months, and one finger has recently swollen.",
+          "realPhoto": "dn-psoriasis-l"
         }
       }
     },
@@ -524,5 +590,33 @@
       "As his GP you can diagnose, prescribe and refer. Every answer in this room is a decision about Jordan.",
       "Make the right ones, and the door will open."
     ]
+  },
+  "history": {
+    "headline": "The first photographic atlas of skin disease",
+    "who": {
+      "name": "Alexander Balmanno Squire",
+      "pics": [],
+      "note": "No portrait of Squire is free to use."
+    },
+    "what": {
+      "name": "Atlas of the Diseases of the Skin",
+      "pics": [
+        {
+          "src": "history/room1/squire-atlas-cover.jpg",
+          "remote": "https://archive.org/download/b21691575/page/n0_w800.jpg",
+          "credit": "Balmanno Squire, Atlas of the Diseases of the Skin (1878), Royal College of Physicians of Edinburgh copy",
+          "licence": "Public domain",
+          "sourceUrl": "https://archive.org/details/b21691575"
+        },
+        {
+          "src": "history/room1/page7-500px-Atlas_of_the_diseases_of_the_skin._-Pt._1-_-IA_b21691575-.pdf.jpg",
+          "caption": "Squire's Atlas of the Diseases of the Skin: the book in its original paper cover, and one of its coloured plates. His 1865 atlas of hand-coloured photographs survives only as rare printed copies that haven't been scanned.",
+          "credit": "Balmanno Squire, from the Royal College of Physicians of Edinburgh",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_of_the_diseases_of_the_skin._(Pt._1)_(IA_b21691575).pdf",
+          "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Atlas_of_the_diseases_of_the_skin._%28Pt._1%29_%28IA_b21691575%29.pdf/page7-500px-Atlas_of_the_diseases_of_the_skin._%28Pt._1%29_%28IA_b21691575%29.pdf.jpg"
+        }
+      ]
+    }
   }
 }

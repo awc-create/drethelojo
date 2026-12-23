@@ -460,5 +460,47 @@
       "In this clinic you hold the dermatoscope and the scalpel, and you lead his cancer care.",
       "But a man who has worked outdoors for fifty years rarely brings just one lesion."
     ]
+  },
+  "history": {
+    "headline": "Four letters that catch melanoma early",
+    "who": {
+      "name": "Kopf, Friedman and Rigel, New York University",
+      "pics": [],
+      "note": "No portrait of them is free to use."
+    },
+    "what": {
+      "name": "The ABCD rule for melanoma",
+      "pics": [
+        {
+          "src": "history/room4/Melanoma_Asymmetry.jpg",
+          "caption": "Asymmetry, Border, Colour, Diameter.",
+          "credit": "National Cancer Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanoma_Asymmetry.jpg",
+          "remote": "https://upload.wikimedia.org/wikipedia/commons/d/de/Melanoma_Asymmetry.jpg"
+        },
+        {
+          "src": "history/room4/Melanoma_Border.jpg",
+          "credit": "National Cancer Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanoma_Border.jpg",
+          "remote": "https://upload.wikimedia.org/wikipedia/commons/6/62/Melanoma_Border.jpg"
+        },
+        {
+          "src": "history/room4/Melanoma_Color.jpg",
+          "credit": "National Cancer Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanoma_Color.jpg",
+          "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Melanoma_Color.jpg"
+        },
+        {
+          "src": "history/room4/Melanoma_Diameter.jpg",
+          "credit": "National Cancer Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanoma_Diameter.jpg",
+          "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Melanoma_Diameter.jpg"
+        }
+      ]
+    }
   }
 }

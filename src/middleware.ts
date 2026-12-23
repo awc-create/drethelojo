@@ -79,7 +79,12 @@ export async function middleware(req: NextRequest) {
 
   // ── Private preview: only unlocked devices can see the site ──
   // Unlock link and the deploy health check bypass the lock and the gate
-  if (pathname === '/api/device/unlock' || pathname === '/api/healthz') return NextResponse.next();
+  if (
+    pathname === '/api/device/unlock' ||
+    pathname === '/api/healthz' ||
+    pathname === '/api/health'
+  )
+    return NextResponse.next();
   if (deviceLockEnabled()) {
     if (!(await verifyToken(req.cookies.get(DEVICE_COOKIE)?.value))) {
       return new NextResponse(lockedPageHtml(host), {

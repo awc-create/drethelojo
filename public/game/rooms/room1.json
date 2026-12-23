@@ -114,7 +114,8 @@
             "Lichen planus thins the nail and can split it lengthways; it doesn't make it thick and crumbly.",
             "A bruise is dark red to black and grows out with the nail; it doesn't crumble."
           ],
-          "photo": "dn-onycho-l"
+          "photo": "dn-onycho-l",
+          "image": "fungal-toenail.webp"
         },
         {
           "stem": "Photo 6: two weeks after a sore throat, a 19-year-old has dozens of small, drop-shaped, scaly pink spots across his trunk. He is well.",
@@ -132,7 +133,8 @@
             "",
             "Lichen planus is violet, flat-topped and very itchy, usually on the wrists."
           ],
-          "photo": "dn-guttate-l"
+          "photo": "dn-guttate-l",
+          "image": "guttate-psoriasis.webp"
         },
         {
           "stem": "Photo 7: itchy raised weals over the trunk and limbs. Each one fades completely within a few hours and leaves no mark, though new ones keep appearing. Jordan's plaques have stayed in the same places for months.",
@@ -215,7 +217,8 @@
             "No fungus is involved; scrapings from a psoriasis plaque are negative.",
             "The scale sits on the surface layer (the epidermis); the deeper layers aren't dissolving.",
             ""
-          ]
+          ],
+          "image": "psoriasis-turnover.webp"
         },
         {
           "stem": "Jordan asks whether the cream you are about to prescribe will cure it for good.",
@@ -232,7 +235,8 @@
             "Promising a cure sets him up to feel the treatment has failed at the first flare.",
             "Nothing he is using is harmful. Stopping everything removes the partial benefit he has.",
             "Emollients soften scale and reduce itch; they are part of good care, not a problem."
-          ]
+          ],
+          "image": "psoriasis-relapsing.webp"
         },
         {
           "stem": "He asks whether anything he is doing might be making it worse.",
@@ -249,7 +253,8 @@
             "",
             "Diet has a weak link at most; it is not the only factor and not the main one.",
             "Cold, dry weather can worsen it, but it is one of many triggers."
-          ]
+          ],
+          "image": "psoriasis-triggers.webp"
         },
         {
           "stem": "He mentions an hour of stiffness in his fingers every morning for months, and one finger has recently swollen up like a sausage.",
@@ -284,7 +289,8 @@
             "More cream won't stop heat and fluid loss across his whole skin; he needs to be seen today.",
             "A week is too long: shivering with red skin all over can become dangerous within days.",
             "This isn't itch or hives; an antihistamine treats neither the cause nor the risk."
-          ]
+          ],
+          "image": "erythroderma.webp"
         }
       ]
     },
@@ -391,7 +397,8 @@
             "Weals of urticaria fade within hours and have no pus or hair at the centre.",
             "Scabies itches worst at night, with burrows in the finger webs, not pustules around hairs."
           ],
-          "photo": "dn-folliculitis-l"
+          "photo": "dn-folliculitis-l",
+          "image": "folliculitis.webp"
         },
         {
           "title": "Next patient: Owen, 52",
@@ -410,7 +417,8 @@
             "",
             "Pompholyx is itchy deep blisters on the palms and finger sides, usually on both hands."
           ],
-          "photo": "dn-tineamanuum-l"
+          "photo": "dn-tineamanuum-l",
+          "image": "tinea-manuum.webp"
         },
         {
           "title": "Last patient: Tom, 41",
